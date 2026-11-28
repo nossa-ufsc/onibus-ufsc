@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "blumenau",
  "fonte": "https://bus2.info/reports/2you/5f1lx",
- "coletadoEm": "2026-11-27T19:03:09.898Z",
+ "coletadoEm": "2026-11-28T17:37:45.001Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -19563,6 +19563,11 @@
        "previsto": false
       },
       {
+       "hora": "20:15",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
        "hora": "20:45",
        "acessivel": true,
        "previsto": false
@@ -20766,8 +20771,8 @@
      ]
     }
    ],
-   "hash": "bb5fe88b11533d19",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "3f0a2914e7851537",
+   "alteradaEm": "2026-11-28T17:37:45.001Z"
   },
   {
    "codigo": "81",
@@ -38238,7 +38243,7 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Circular - Term. Aterro (Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -44149,12 +44154,12 @@
      ]
     },
     {
-     "nome": "Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro",
+     "nome": "Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro",
      "origens": [
-      "Bairro (Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro)"
+      "Bairro (Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 25925,
+     "comprimentoM": 25887,
      "coordenadas": [
       [
        -49.09513,
@@ -44913,16 +44918,12 @@
        -26.87062
       ],
       [
-       -49.09606,
-       -26.87057
+       -49.09591,
+       -26.87058
       ],
       [
-       -49.09606,
-       -26.87041
-      ],
-      [
-       -49.0959,
-       -26.8704
+       -49.09591,
+       -26.87048
       ]
      ],
      "pontos": [
@@ -44938,8 +44939,8 @@
       },
       {
        "pontoId": "scqe",
-       "distanciaM": 25925,
-       "segundos": 3217
+       "distanciaM": 25887,
+       "segundos": 3704
       }
      ]
     },
@@ -53963,12 +53964,12 @@
      ]
     },
     {
-     "nome": "Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro",
+     "nome": "Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro",
      "origens": [
-      "Circular - Term. Aterro (Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro)"
+      "Circular - Term. Aterro (Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 25925,
+     "comprimentoM": 25887,
      "coordenadas": [
       [
        -49.09513,
@@ -54727,16 +54728,12 @@
        -26.87062
       ],
       [
-       -49.09606,
-       -26.87057
+       -49.09591,
+       -26.87058
       ],
       [
-       -49.09606,
-       -26.87041
-      ],
-      [
-       -49.0959,
-       -26.8704
+       -49.09591,
+       -26.87048
       ]
      ],
      "pontos": [
@@ -54752,8 +54749,8 @@
       },
       {
        "pontoId": "scqe",
-       "distanciaM": 25925,
-       "segundos": 3217
+       "distanciaM": 25887,
+       "segundos": 3704
       }
      ]
     },
@@ -63777,12 +63774,12 @@
      ]
     },
     {
-     "nome": "Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro",
+     "nome": "Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro",
      "origens": [
-      "Term. Aterro (Term. Aterro/Pedro Zimmermann/BR 470/1º Janeiro/Morro Laguna/Santa Clara/1º Janeiro/2 Setembro/Term. Aterro)"
+      "Term. Aterro (Term. Aterro / Pedro Zimmermann / BR 470 / 1º Janeiro / Morro Laguna / Santa Clara / 1º Janeiro / 2 Setembro / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 25925,
+     "comprimentoM": 25887,
      "coordenadas": [
       [
        -49.09513,
@@ -64541,16 +64538,12 @@
        -26.87062
       ],
       [
-       -49.09606,
-       -26.87057
+       -49.09591,
+       -26.87058
       ],
       [
-       -49.09606,
-       -26.87041
-      ],
-      [
-       -49.0959,
-       -26.8704
+       -49.09591,
+       -26.87048
       ]
      ],
      "pontos": [
@@ -64566,8 +64559,8 @@
       },
       {
        "pontoId": "scqe",
-       "distanciaM": 25925,
-       "segundos": 3217
+       "distanciaM": 25887,
+       "segundos": 3704
       }
      ]
     },
@@ -67809,8 +67802,8 @@
      ]
     }
    ],
-   "hash": "ccbccdcc8afc1015",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "6aabe0725fb31ae3",
+   "alteradaEm": "2026-11-28T17:37:45.001Z"
   },
   {
    "codigo": "120",
@@ -67872,7 +67865,7 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "05:23",
+       "hora": "05:20",
        "acessivel": true,
        "previsto": false
       },
@@ -78017,8 +78010,8 @@
      ]
     }
    ],
-   "hash": "15619090b5d868aa",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "f5a2c1f5f2f9e0d9",
+   "alteradaEm": "2026-11-28T17:37:45.001Z"
   },
   {
    "codigo": "121",
@@ -160361,7 +160354,7 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "05:20",
+       "hora": "05:25",
        "acessivel": false,
        "previsto": false
       },
@@ -167818,8 +167811,8 @@
      ]
     }
    ],
-   "hash": "b002d425dd88a82c",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "71734ca82fa2cfbd",
+   "alteradaEm": "2026-11-28T17:37:45.001Z"
   },
   {
    "codigo": "154",
