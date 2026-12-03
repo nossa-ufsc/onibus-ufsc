@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "blumenau",
  "fonte": "https://bus2.info/reports/2you/5f1lx",
- "coletadoEm": "2026-12-02T07:01:34.640Z",
+ "coletadoEm": "2026-12-03T11:43:48.753Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -197883,7 +197883,7 @@
       "Term. Velha (Terminal Aterro / 2 Setembro / Av. Lisboa / Rua Paris / 25 julho / Terminal Fortaleza)"
      ],
      "terminal": null,
-     "comprimentoM": 5974,
+     "comprimentoM": 5966,
      "coordenadas": [
       [
        -49.09536,
@@ -198038,8 +198038,8 @@
        -26.87976
       ],
       [
-       -49.06738,
-       -26.87954
+       -49.06745,
+       -26.87948
       ],
       [
        -49.06768,
@@ -198062,8 +198062,8 @@
        -26.88056
       ],
       [
-       -49.068,
-       -26.88043
+       -49.06804,
+       -26.88049
       ]
      ],
      "pontos": [
@@ -198541,8 +198541,8 @@
      ]
     }
    ],
-   "hash": "17d5400e69ac4a1b",
-   "alteradaEm": "2026-12-02T07:01:34.640Z"
+   "hash": "b2a3860954d9c965",
+   "alteradaEm": "2026-12-03T11:43:48.753Z"
   },
   {
    "codigo": "320",
