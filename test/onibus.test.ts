@@ -2,10 +2,11 @@
 // Se o formato mudar, estes testes (e a validação da coleta) quebram antes de dado ruim chegar ao app.
 
 import { describe, expect, test } from 'bun:test';
-import { decodificar, type DetalheViagem, type Rota, type Tabela } from '../src/lib/bus2';
+import { decodificar, detalheViagem, tabela, type DetalheViagem, type Rota, type Tabela } from '../src/lib/bus2';
 import { montarLinha } from '../src/lib/montar';
-import { paraApp } from '../src/lib/convex';
+import { convexSiteUrls, paraApp } from '../src/lib/convex';
 import { parseCatalogo } from '../src/lib/fenix';
+import { assertSafeId, fetchWithAllowedRedirects, readBoundedBytes, readTruncatedText } from '../src/lib/http';
 import { validarLinha } from '../src/lib/validate';
 import { diasEspeciais } from '../src/lib/feriados';
 import { distLL } from '../src/lib/geo';
@@ -26,11 +27,12 @@ const comoLinha = (l: Omit<Linha, 'hash' | 'alteradaEm'>): Linha => ({ ...l, has
 describe('Florianópolis · 188 TICEN/UFSC', () => {
   test('um quadro de dias úteis, ligado ao trajeto, com o tempo oficial até cada ponto do campus', async () => {
     const f = await fixture('fl-188');
-    const m = montarLinha(FLORIPA, f.rota, f.tabela, f.detalhes, HOJE, 'https://x/188')!;
+    const urlOficial = 'https://www.consorciofenix.com.br/horarios/ticen-ufsc,188';
+    const m = montarLinha(FLORIPA, f.rota, f.tabela, f.detalhes, HOJE, urlOficial)!;
     expect(m).not.toBeNull();
     const { linha, pontos } = m;
     expect(linha.codigo).toBe('188');
-    expect(linha.url).toBe('https://x/188');
+    expect(linha.url).toBe(urlOficial);
     expect(linha.quadros.map((q) => [q.tipoDia, q.origem])).toEqual([['util', 'TICEN - Plataforma A - Box 14']]);
     expect(linha.quadros[0].saidas.length).toBeGreaterThan(80);
     expect(linha.quadros[0].saidas[0]).toMatchObject({ hora: '06:00', acessivel: true });
@@ -92,8 +94,8 @@ describe('Blumenau · 153 Salto do Norte (circular com várias variantes)', () =
 });
 
 describe('validação', () => {
-  const linha = (horas: string[]): Linha => comoLinha({
-    codigo: 'X', nome: 'X', url: '', caracteristica: null, itinerario: [],
+  const linha = (horas: string[], url = 'https://www.consorciofenix.com.br/horarios'): Linha => comoLinha({
+    codigo: 'X', nome: 'X', url, caracteristica: null, itinerario: [],
     quadros: [{ tipoDia: 'util', origem: 'A', terminal: null, saidas: horas.map((hora) => ({ hora, acessivel: false, previsto: false })) }],
     trajetos: [{ nome: 'A', origens: ['A'], terminal: null, comprimentoM: 1, coordenadas: Array.from({ length: 12 }, (_, i) => [-48.5 + i / 1e3, -27.6]), pontos: [] }],
   });
@@ -106,6 +108,74 @@ describe('validação', () => {
     const l = linha(['08:00']);
     l.quadros[0].origem = 'B';
     expect(validarLinha(l).join()).toContain('sem trajeto');
+  });
+  test('recusa horários inválidos, coordenadas não finitas e URLs fora da lista permitida', () => {
+    expect(validarLinha(linha(['25:00'])).join()).toContain('horário inválido');
+    expect(validarLinha(linha(['abc'])).join()).toContain('horário inválido');
+    const lCoord = linha(['08:00']);
+    lCoord.trajetos[0].coordenadas[0] = [Number.NaN, -27.6];
+    expect(validarLinha(lCoord, [-48.5, -27.6]).join()).toContain('coordenada inválida');
+    expect(validarLinha(linha(['08:00'], '')).join()).toContain('URL inválida');
+    expect(validarLinha(linha(['08:00'], 'http://onibus.info/linhas/0426')).join()).toContain('URL inválida');
+    expect(validarLinha(linha(['08:00'], 'https://evil.example/linhas/0426')).join()).toContain('URL inválida');
+    expect(validarLinha(linha(['08:00'], 'javascript:alert(1)')).join()).toContain('URL inválida');
+  });
+});
+
+describe('segurança HTTP, catálogo e Convex', () => {
+  test('parseCatalogo rejeita URLs fora do padrão /horarios/...', () => {
+    const htmlMalicioso = `[{"url":"\\/horarios\\/..\\/../evil","name":"188 - Teste"}]`;
+    expect(() => parseCatalogo(htmlMalicioso)).toThrow();
+    const htmlExterno = `[{"url":"\\/horarios\\/ok?x=1","name":"188 - Teste"}]`;
+    expect(() => parseCatalogo(htmlExterno)).toThrow();
+  });
+
+  test('assertSafeId e bus2 rejeitam IDs com traversal ou caracteres inválidos', async () => {
+    expect(assertSafeId('0426-0', 'shape_id')).toBe('0426-0');
+    expect(() => assertSafeId('../etc', 'shape_id')).toThrow();
+    expect(() => assertSafeId('123?foo=bar', 'route_id')).toThrow();
+    expect(() => assertSafeId('', 'route_id')).toThrow();
+    await expect(tabela('../bad')).rejects.toThrow();
+    await expect(detalheViagem('id&other=1')).rejects.toThrow();
+  });
+
+  test('readBoundedBytes e readTruncatedText aplicam limites rígidos', async () => {
+    const grande = new Response('a'.repeat(100), { headers: { 'content-length': '100' } });
+    await expect(readBoundedBytes(grande, 50)).rejects.toThrow(/limite/);
+    const semHeader = new Response(new ReadableStream({
+      start(controller) {
+        controller.enqueue(new Uint8Array(40));
+        controller.enqueue(new Uint8Array(40));
+        controller.close();
+      },
+    }));
+    await expect(readBoundedBytes(semHeader, 50)).rejects.toThrow(/limite/);
+    const erroGrande = new Response('x'.repeat(2_000));
+    expect((await readTruncatedText(erroGrande, 500)).length).toBe(500);
+  });
+
+  test('fetchWithAllowedRedirects limita saltos e valida Location', async () => {
+    const originalFetch = globalThis.fetch;
+    try {
+      globalThis.fetch = (async () => new Response(null, { status: 302, headers: { location: 'https://evil.example/x' } })) as unknown as typeof fetch;
+      await expect(
+        fetchWithAllowedRedirects('https://curitibanos.ufsc.br/a.pdf', {}, (u) => {
+          if (u.hostname !== 'curitibanos.ufsc.br') throw new Error('host bloqueado');
+          return u;
+        }, 3),
+      ).rejects.toThrow('host bloqueado');
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+
+  test('convexSiteUrls exige HTTPS válido', () => {
+    expect(convexSiteUrls('https://app.convex.site/, https://dev.convex.site')).toEqual([
+      'https://app.convex.site',
+      'https://dev.convex.site',
+    ]);
+    expect(() => convexSiteUrls('http://app.convex.site')).toThrow(/HTTPS/);
+    expect(() => convexSiteUrls('nao-e-url')).toThrow(/inválida/);
   });
 });
 

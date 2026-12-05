@@ -4,7 +4,7 @@ import { afterEach, describe, expect, test } from 'bun:test';
 import { CAMPI } from '../src/campi';
 import { coletarOnibusInfo } from '../src/fontes/onibusinfo';
 import { desenhoDe, lerTabela } from '../src/fontes/movitech';
-import { lerComunicado } from '../src/fontes/curitibanos';
+import { lerComunicado, validarUrlPdfUfsc } from '../src/fontes/curitibanos';
 import { validarLinha } from '../src/lib/validate';
 import { diasEspeciais } from '../src/lib/feriados';
 import type { Linha } from '../src/lib/types';
@@ -77,6 +77,16 @@ describe('Curitibanos · comunicado da UFSC', () => {
 
   test('PDF de outro formato falha em vez de gravar vazio', () => {
     expect(() => lerComunicado('Comunicado sobre outra coisa')).toThrow();
+  });
+
+  test('validarUrlPdfUfsc restringe host a ufsc.br e promove http para https', () => {
+    expect(validarUrlPdfUfsc('http://curitibanos.ufsc.br/files/comunicado.pdf').toString())
+      .toBe('https://curitibanos.ufsc.br/files/comunicado.pdf');
+    expect(validarUrlPdfUfsc('https://ufsc.br/comunicado.pdf').toString())
+      .toBe('https://ufsc.br/comunicado.pdf');
+    expect(() => validarUrlPdfUfsc('https://evil.example/comunicado.pdf')).toThrow(/host não permitido/);
+    expect(() => validarUrlPdfUfsc('https://ufsc.br.evil.example/comunicado.pdf')).toThrow(/host não permitido/);
+    expect(() => validarUrlPdfUfsc('file:///etc/passwd')).toThrow();
   });
 });
 

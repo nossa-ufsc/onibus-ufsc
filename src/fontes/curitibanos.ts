@@ -8,11 +8,12 @@
 // Layout diferente no PDF = erro (a coleta falha e o app fica com o último dado bom).
 
 import { extractText, getDocumentProxy } from 'unpdf';
-import { fetchJson } from '../lib/http';
+import { fetchJson, fetchWithAllowedRedirects, MAX_RESPONSE_BYTES, readBoundedBytes } from '../lib/http';
 import type { Coleta, Coletor } from './tipos';
 import type { Quadro, Trajeto } from '../lib/types';
 
 const PAGINA = 'https://curitibanos.ufsc.br/?rest_route=/wp/v2/pages/20481';
+const BASE_CURITIBANOS = 'https://curitibanos.ufsc.br/';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 /** Ponto de embarque na sede (frente do bloco CBS-01). */
 const CBS01 = { id: 'ufsc-cbs-01', nome: 'UFSC · CBS-01 (sede)', lat: -27.2849, lon: -50.5348 };
@@ -20,6 +21,19 @@ const CBS01 = { id: 'ufsc-cbs-01', nome: 'UFSC · CBS-01 (sede)', lat: -27.2849,
 const PERNA_S = 600;
 
 export interface Perna { hora: string; origem: string; destino: string; periodo: string }
+
+/** Valida URL do PDF do comunicado: só HTTPS (ou HTTP promovido a HTTPS) em domínio ufsc.br. */
+export function validarUrlPdfUfsc(entrada: string | URL): URL {
+  const u = entrada instanceof URL ? new URL(entrada.toString()) : new URL(entrada, BASE_CURITIBANOS);
+  if (u.username || u.password) throw new Error(`URL de PDF com credenciais não permitida: ${u.origin}`);
+  const host = u.hostname.toLowerCase();
+  if (host !== 'ufsc.br' && !host.endsWith('.ufsc.br')) {
+    throw new Error(`host não permitido para PDF do comunicado: ${host}`);
+  }
+  if (u.protocol === 'http:') u.protocol = 'https:';
+  else if (u.protocol !== 'https:') throw new Error(`esquema não permitido para PDF do comunicado: ${u.protocol}`);
+  return u;
+}
 
 /** Lê as pernas do circuito no texto do comunicado. Exportado para os testes. */
 export function lerComunicado(texto: string): { pernas: Perna[]; inicio: string | null } {
@@ -41,12 +55,19 @@ async function pdfVigente(): Promise<{ url: string; texto: string; modificada: s
   const html = pag.content.rendered.replace(/&amp;/g, '&');
   const bruto = html.match(/(?:src|href)="([^"]+?\.pdf)/i)?.[1];
   if (!bruto) throw new Error('PDF do comunicado não encontrado na página "Horários de ônibus"');
-  const url = decodeURIComponent(bruto.match(/[?&]url=(https?[^&]+)/)?.[1] ?? bruto);
-  const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60_000) });
-  if (!res.ok) throw new Error(`PDF ${url} -> HTTP ${res.status}`);
-  const pdf = await getDocumentProxy(new Uint8Array(await res.arrayBuffer()));
+  const extraida = decodeURIComponent(bruto.match(/[?&]url=(https?[^&]+)/)?.[1] ?? bruto);
+  const urlValidada = validarUrlPdfUfsc(extraida).toString();
+  const { res, finalUrl } = await fetchWithAllowedRedirects(
+    urlValidada,
+    { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60_000) },
+    validarUrlPdfUfsc,
+    3,
+  );
+  if (!res.ok) throw new Error(`PDF ${finalUrl} -> HTTP ${res.status}`);
+  const bytes = await readBoundedBytes(res, MAX_RESPONSE_BYTES);
+  const pdf = await getDocumentProxy(bytes);
   const { text } = await extractText(pdf, { mergePages: true });
-  return { url, texto: text, modificada: pag.modified };
+  return { url: finalUrl, texto: text, modificada: pag.modified };
 }
 
 export const coletarCuritibanos: Coletor = async (c) => {

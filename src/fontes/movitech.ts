@@ -11,7 +11,7 @@
 // Sem tempo por parada na fonte: o app estima pela distância percorrida (`distanciaM`).
 
 import { comprimento, distanciasEmOrdem, distLL, passagens, simplificar, type LonLat } from '../lib/geo';
-import { mapLimitado } from '../lib/http';
+import { assertSafeId, mapLimitado, readBoundedJson, readBoundedText } from '../lib/http';
 import { itinerarioDeNomes, limpa, noCampus } from '../lib/comum';
 import type { TipoDia, Trajeto } from '../lib/types';
 import type { Coleta, Coletor, PontoCampus } from './tipos';
@@ -42,9 +42,13 @@ function diasDe(texto: string): TipoDia[] {
 
 /** Tabela pública + token/cookie para os POSTs. */
 async function tabelaPublica(base: string) {
-  const res = await fetch(`${base}/view/schedules`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60_000) });
+  const res = await fetch(`${base}/view/schedules`, {
+    headers: { 'User-Agent': UA },
+    redirect: 'error',
+    signal: AbortSignal.timeout(60_000),
+  });
   if (!res.ok) throw new Error(`${base}/view/schedules -> HTTP ${res.status}`);
-  const html = await res.text();
+  const html = await readBoundedText(res);
   const cookie = (res.headers.getSetCookie?.() ?? []).map((c) => c.split(';')[0]).join('; ');
   const token = html.match(/const token = "([^"]+)"/)?.[1];
   if (!token || !cookie.includes('_csrf')) throw new Error('token CSRF da Movitech não encontrado (página mudou?)');
@@ -80,15 +84,17 @@ export const coletarMovitech: Coletor = async (c) => {
   const { viagens, token, cookie } = await tabelaPublica(base);
   const ids = [...new Set(viagens.map((v) => v.id))];
   const trajetorias = await mapLimitado(ids, 3, async (id) => {
-    const res = await fetch(`${base}/schedule/standard-route/${id}`, {
+    const safeId = assertSafeId(id, 'trajeto_id');
+    const res = await fetch(`${base}/schedule/standard-route/${encodeURIComponent(safeId)}`, {
       method: 'POST',
       headers: { 'User-Agent': UA, Cookie: cookie, 'Content-Type': 'application/x-www-form-urlencoded', 'X-Requested-With': 'XMLHttpRequest' },
       body: new URLSearchParams({ _csrf: token }),
+      redirect: 'error',
       signal: AbortSignal.timeout(60_000),
     });
-    if (!res.ok) throw new Error(`trajeto ${id} -> HTTP ${res.status}`);
-    const j = (await res.json()) as { data?: Trajetoria };
-    if (!j.data || !Array.isArray(j.data.route)) throw new Error(`trajeto ${id} fora do formato`);
+    if (!res.ok) throw new Error(`trajeto ${safeId} -> HTTP ${res.status}`);
+    const j = await readBoundedJson<{ data?: Trajetoria }>(res);
+    if (!j.data || !Array.isArray(j.data.route)) throw new Error(`trajeto ${safeId} fora do formato`);
     return j.data;
   }, 200);
   console.log(`[${c.chave}] ${viagens.length} viagens, ${ids.length} trajetos`);

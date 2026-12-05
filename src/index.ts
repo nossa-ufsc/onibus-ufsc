@@ -79,6 +79,12 @@ async function coletar(c: Campus, agora: Date): Promise<{ dados: DadosOnibus; re
   return { dados, resumo: partes.length ? `${c.chave}: ${partes.join(' · ')}` : '' };
 }
 
+function sanitizarResumoMarkdown(s: string): string {
+  return s
+    .replace(/[\u0000-\u001f\u007f]/g, ' ')
+    .replace(/[\\`*_{}[\]()#<>|!~]/g, '\\$&');
+}
+
 async function main() {
   const agora = new Date();
   const campi = escolhidos.length ? CAMPI.filter((c) => escolhidos.includes(c.chave)) : CAMPI;
@@ -106,7 +112,10 @@ async function main() {
 
   if (!DRY) await Bun.write('data/mudancas.txt', resumos.join(' | ') + '\n'); // usado na mensagem de commit
   if (process.env.GITHUB_STEP_SUMMARY) {
-    await Bun.write(process.env.GITHUB_STEP_SUMMARY, `### Ônibus dos campi\n\n${resumos.map((r) => `- ${r}`).join('\n') || '- sem mudanças nas linhas'}\n`);
+    await Bun.write(
+      process.env.GITHUB_STEP_SUMMARY,
+      `### Ônibus dos campi\n\n${resumos.map((r) => `- ${sanitizarResumoMarkdown(r)}`).join('\n') || '- sem mudanças nas linhas'}\n`,
+    );
   }
   if (falhou) process.exit(1);
 }

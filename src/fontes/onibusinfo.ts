@@ -12,7 +12,7 @@
 
 import { decodificar } from '../lib/bus2';
 import { comprimento, simplificar } from '../lib/geo';
-import { fetchJson, mapLimitado } from '../lib/http';
+import { assertSafeId, fetchJson, mapLimitado } from '../lib/http';
 import { itinerarioDeNomes, limpa, noCampus, segundosDe } from '../lib/comum';
 import type { Quadro, TipoDia, Trajeto } from '../lib/types';
 import type { Coleta, Coletor, PontoCampus } from './tipos';
@@ -36,7 +36,7 @@ interface HorarioParada { stop_sequence: number; stop_id: string; arrival_time: 
 
 const SERVICOS: Record<string, TipoDia> = { DU: 'util', SAB: 'sabado', DOM: 'domingo' };
 function tipoDia(id: string, nome: string): TipoDia | null {
-  if (SERVICOS[id]) return SERVICOS[id];
+  if (Object.hasOwn(SERVICOS, id)) return SERVICOS[id];
   const n = nome.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   if (n.startsWith('dia')) return 'util';
   if (n.startsWith('sab')) return 'sabado';
@@ -58,19 +58,23 @@ export const coletarOnibusInfo: Coletor = async (c) => {
   // 2) linhas e trajetos que param no campus
   const trajetosDoCampus = new Map<string, Set<string>>(); // linha → shape_ids
   for (const id of pontos.keys()) {
-    for (const r of await get<LinhaDaParada[]>(`stoproutes/${id}`)) {
-      if (!trajetosDoCampus.has(r.route_id)) trajetosDoCampus.set(r.route_id, new Set());
-      trajetosDoCampus.get(r.route_id)!.add(r.shape_id);
+    const safeStopId = assertSafeId(id, 'stop_id');
+    for (const r of await get<LinhaDaParada[]>(`stoproutes/${encodeURIComponent(safeStopId)}`)) {
+      const safeRouteId = assertSafeId(limpa(r.route_id), 'route_id', 32);
+      const safeShapeId = assertSafeId(r.shape_id, 'shape_id');
+      if (!trajetosDoCampus.has(safeRouteId)) trajetosDoCampus.set(safeRouteId, new Set());
+      trajetosDoCampus.get(safeRouteId)!.add(safeShapeId);
     }
   }
-  const catalogo = new Map((await get<Rota[]>('routes')).map((r) => [r.route_id, r]));
+  const catalogo = new Map((await get<Rota[]>('routes')).map((r) => [limpa(r.route_id), r]));
   console.log(`[${c.chave}] ${pontos.size} pontos no campus, ${trajetosDoCampus.size} linhas param neles`);
 
   const out: Coleta = { linhas: [], pontos: [...pontos.values()] };
-  const linhas = await mapLimitado([...trajetosDoCampus], 3, async ([codigo, shapes]) => {
+  const linhas = await mapLimitado([...trajetosDoCampus], 3, async ([codigoBruto, shapes]) => {
+    const codigo = assertSafeId(limpa(codigoBruto), 'codigo', 32);
     const [viagens, sentidos] = await Promise.all([
-      get<ViagemModelo[]>(`routetrips/${codigo}`),
-      get<Sentido[]>(`timetable/${codigo}`),
+      get<ViagemModelo[]>(`routetrips/${encodeURIComponent(codigo)}`),
+      get<Sentido[]>(`timetable/${encodeURIComponent(codigo)}`),
     ]);
     const quadros: Quadro[] = [];
     const trajetos: Trajeto[] = [];
@@ -87,9 +91,10 @@ export const coletarOnibusInfo: Coletor = async (c) => {
         continue;
       }
       const origem = limpa(saida.stop_name);
+      const safeShapeId = assertSafeId(v.shape_id, 'shape_id');
       const [paradas, shape] = await Promise.all([
-        get<ParadaDoTrajeto[]>(`shapestops/${v.shape_id}`),
-        get<string>(`shapes/${v.shape_id}`),
+        get<ParadaDoTrajeto[]>(`shapestops/${encodeURIComponent(safeShapeId)}`),
+        get<string>(`shapes/${encodeURIComponent(safeShapeId)}`),
       ]);
       paradas.sort((a, b) => a.stop_order - b.stop_order);
 
@@ -99,7 +104,8 @@ export const coletarOnibusInfo: Coletor = async (c) => {
         Number(b.svc === 'DU') - Number(a.svc === 'DU') || Math.abs(segundosDe(a.departure_time) - 43200) - Math.abs(segundosDe(b.departure_time) - 43200))[0];
       const segundos = new Map<string, number>();
       if (modelo) {
-        const ht = await get<HorarioParada[]>(`stoptimes/${modelo.trip_id}`);
+        const safeTripId = assertSafeId(modelo.trip_id, 'trip_id');
+        const ht = await get<HorarioParada[]>(`stoptimes/${encodeURIComponent(safeTripId)}`);
         const base = segundosDe(ht[0]?.departure_time ?? modelo.departure_time);
         for (const h of ht) {
           let s = segundosDe(h.arrival_time) - base;
@@ -139,7 +145,7 @@ export const coletarOnibusInfo: Coletor = async (c) => {
     return {
       codigo,
       nome: limpa(info?.route_long_name ?? codigo),
-      url: `https://onibus.info/linhas/${codigo}`,
+      url: `https://onibus.info/linhas/${encodeURIComponent(codigo)}`,
       caracteristica: null,
       quadros,
       itinerario,

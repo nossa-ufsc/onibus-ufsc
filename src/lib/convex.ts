@@ -3,6 +3,7 @@
 // CONVEX_SITE_URL aceita vários deployments separados por vírgula (dev e prod).
 
 import { distLL, type LonLat } from './geo';
+import { readTruncatedText } from './http';
 import type { DadosOnibus } from './types';
 
 /** Raio em volta do campus que interessa ao mapa do app. */
@@ -59,18 +60,31 @@ export async function enviarParaConvex(dados: DadosOnibus): Promise<'enviado' | 
       method: 'POST',
       headers: { 'content-type': 'application/json', authorization: `Bearer ${chave}` },
       body: corpo,
+      redirect: 'error',
       signal: AbortSignal.timeout(60_000),
     }).catch((err: unknown) => err as Error);
     if (res instanceof Error) erros.push(`${base}: ${res.message}`);
-    else if (!res.ok) erros.push(`${base}: HTTP ${res.status}: ${await res.text()}`);
+    else if (!res.ok) erros.push(`${base}: HTTP ${res.status}: ${await readTruncatedText(res, 500)}`);
   }
   if (erros.length) throw new Error(`Convex /ingest/bus-lines -> ${erros.join(' | ')}`);
   return 'enviado';
 }
 
-function convexSiteUrls(): string[] {
-  return (process.env.CONVEX_SITE_URL ?? '')
+export function convexSiteUrls(raw = process.env.CONVEX_SITE_URL ?? ''): string[] {
+  return raw
     .split(',')
-    .map((url) => url.trim().replace(/\/$/, ''))
-    .filter(Boolean);
+    .map((url) => url.trim())
+    .filter(Boolean)
+    .map((url) => {
+      let parsed: URL;
+      try {
+        parsed = new URL(url);
+      } catch {
+        throw new Error(`CONVEX_SITE_URL inválida: ${url}`);
+      }
+      if (parsed.protocol !== 'https:' || parsed.username || parsed.password) {
+        throw new Error(`CONVEX_SITE_URL deve usar HTTPS sem credenciais: ${url}`);
+      }
+      return `${parsed.origin}${parsed.pathname.replace(/\/+$/, '')}`;
+    });
 }
