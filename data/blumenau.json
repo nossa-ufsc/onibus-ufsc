@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "blumenau",
  "fonte": "https://bus2.info/reports/2you/5f1lx",
- "coletadoEm": "2026-12-04T18:06:12.883Z",
+ "coletadoEm": "2026-12-05T18:08:01.978Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -8829,33 +8829,6 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Term. Fonte (Sai Ponto Cedup / Term. Aterro)",
-     "terminal": null,
-     "saidas": [
-      {
-       "hora": "11:33",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:04",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:05",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "21:45",
-       "acessivel": true,
-       "previsto": false
-      }
-     ]
-    },
-    {
-     "tipoDia": "util",
      "origem": "Term. Fonte (Term. Proeb / Escola Agricola / Term. Aterro)",
      "terminal": null,
      "saidas": [
@@ -8883,6 +8856,28 @@
      "saidas": [
       {
        "hora": "21:18",
+       "acessivel": true,
+       "previsto": false
+      }
+     ]
+    },
+    {
+     "tipoDia": "util",
+     "origem": "Term. Fonte (Sai Ponto Cedup / Term. Aterro)",
+     "terminal": null,
+     "saidas": [
+      {
+       "hora": "11:33",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
+       "hora": "17:04",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
+       "hora": "17:05",
        "acessivel": true,
        "previsto": false
       }
@@ -9793,124 +9788,6 @@
      ]
     },
     {
-     "nome": "Sai Ponto Cedup / Term. Aterro",
-     "origens": [
-      "Term. Fonte (Sai Ponto Cedup / Term. Aterro)"
-     ],
-     "terminal": null,
-     "comprimentoM": 3496,
-     "coordenadas": [
-      [
-       -49.09849,
-       -26.89422
-      ],
-      [
-       -49.0983,
-       -26.89179
-      ],
-      [
-       -49.09676,
-       -26.88771
-      ],
-      [
-       -49.09671,
-       -26.88688
-      ],
-      [
-       -49.09689,
-       -26.88674
-      ],
-      [
-       -49.09871,
-       -26.88698
-      ],
-      [
-       -49.09977,
-       -26.88674
-      ],
-      [
-       -49.10026,
-       -26.88651
-      ],
-      [
-       -49.10033,
-       -26.88596
-      ],
-      [
-       -49.09966,
-       -26.88428
-      ],
-      [
-       -49.09988,
-       -26.88408
-      ],
-      [
-       -49.1017,
-       -26.88364
-      ],
-      [
-       -49.10202,
-       -26.88338
-      ],
-      [
-       -49.10232,
-       -26.88208
-      ],
-      [
-       -49.10097,
-       -26.87911
-      ],
-      [
-       -49.10172,
-       -26.87754
-      ],
-      [
-       -49.1016,
-       -26.87725
-      ],
-      [
-       -49.10133,
-       -26.87705
-      ],
-      [
-       -49.09804,
-       -26.87527
-      ],
-      [
-       -49.09594,
-       -26.8722
-      ],
-      [
-       -49.09485,
-       -26.87143
-      ],
-      [
-       -49.09484,
-       -26.87108
-      ],
-      [
-       -49.09501,
-       -26.87086
-      ],
-      [
-       -49.09516,
-       -26.87085
-      ]
-     ],
-     "pontos": [
-      {
-       "pontoId": "63a",
-       "distanciaM": 2978,
-       "segundos": 398
-      },
-      {
-       "pontoId": "sco2",
-       "distanciaM": 3496,
-       "segundos": 467
-      }
-     ]
-    },
-    {
      "nome": "Term. Proeb / Escola Agricola / Term. Aterro",
      "origens": [
       "Term. Fonte (Term. Proeb / Escola Agricola / Term. Aterro)"
@@ -10103,10 +9980,128 @@
        "segundos": 1195
       }
      ]
+    },
+    {
+     "nome": "Sai Ponto Cedup / Term. Aterro",
+     "origens": [
+      "Term. Fonte (Sai Ponto Cedup / Term. Aterro)"
+     ],
+     "terminal": null,
+     "comprimentoM": 3496,
+     "coordenadas": [
+      [
+       -49.09849,
+       -26.89422
+      ],
+      [
+       -49.0983,
+       -26.89179
+      ],
+      [
+       -49.09676,
+       -26.88771
+      ],
+      [
+       -49.09671,
+       -26.88688
+      ],
+      [
+       -49.09689,
+       -26.88674
+      ],
+      [
+       -49.09871,
+       -26.88698
+      ],
+      [
+       -49.09977,
+       -26.88674
+      ],
+      [
+       -49.10026,
+       -26.88651
+      ],
+      [
+       -49.10033,
+       -26.88596
+      ],
+      [
+       -49.09966,
+       -26.88428
+      ],
+      [
+       -49.09988,
+       -26.88408
+      ],
+      [
+       -49.1017,
+       -26.88364
+      ],
+      [
+       -49.10202,
+       -26.88338
+      ],
+      [
+       -49.10232,
+       -26.88208
+      ],
+      [
+       -49.10097,
+       -26.87911
+      ],
+      [
+       -49.10172,
+       -26.87754
+      ],
+      [
+       -49.1016,
+       -26.87725
+      ],
+      [
+       -49.10133,
+       -26.87705
+      ],
+      [
+       -49.09804,
+       -26.87527
+      ],
+      [
+       -49.09594,
+       -26.8722
+      ],
+      [
+       -49.09485,
+       -26.87143
+      ],
+      [
+       -49.09484,
+       -26.87108
+      ],
+      [
+       -49.09501,
+       -26.87086
+      ],
+      [
+       -49.09516,
+       -26.87085
+      ]
+     ],
+     "pontos": [
+      {
+       "pontoId": "63a",
+       "distanciaM": 2978,
+       "segundos": 398
+      },
+      {
+       "pontoId": "sco2",
+       "distanciaM": 3496,
+       "segundos": 467
+      }
+     ]
     }
    ],
-   "hash": "80920ce49295dbe0",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "eebcce4cbfc136a6",
+   "alteradaEm": "2026-12-05T18:08:01.978Z"
   },
   {
    "codigo": "20",
