@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "blumenau",
  "fonte": "https://bus2.info/reports/2you/5f1lx",
- "coletadoEm": "2026-12-07T23:15:20.158Z",
+ "coletadoEm": "2026-12-08T21:27:07.114Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -23917,7 +23917,7 @@
     "Rua Professor Herman Lange",
     "Rua Guilherme Scharf",
     "Rua 1º de Janeiro",
-    "Rua 1? de Janeiro",
+    "Rua 1ᵒ de Janeiro",
     "Rua 1º de Janeiro",
     "Rua 1? de Janeiro",
     "Rua 1º de Janeiro",
@@ -27738,8 +27738,8 @@
      ]
     }
    ],
-   "hash": "510909d17019fdd4",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "acc334e38bd9f43f",
+   "alteradaEm": "2026-12-08T21:27:07.114Z"
   },
   {
    "codigo": "109",
@@ -29379,7 +29379,7 @@
       {
        "pontoId": "6si",
        "distanciaM": 1003,
-       "segundos": 121
+       "segundos": 135
       }
      ]
     },
@@ -32083,7 +32083,7 @@
       {
        "pontoId": "6si",
        "distanciaM": 1003,
-       "segundos": 121
+       "segundos": 135
       }
      ]
     },
@@ -34787,7 +34787,7 @@
       {
        "pontoId": "6si",
        "distanciaM": 1003,
-       "segundos": 121
+       "segundos": 135
       }
      ]
     },
@@ -37886,8 +37886,8 @@
      ]
     }
    ],
-   "hash": "c24c38c78179149d",
-   "alteradaEm": "2026-12-07T22:58:34.002Z"
+   "hash": "3ac309f905f59efc",
+   "alteradaEm": "2026-12-08T21:27:07.114Z"
   },
   {
    "codigo": "111",
@@ -38359,7 +38359,7 @@
     "Rua Professor Herman Lange",
     "Rua Guilherme Scharf",
     "Rua 1º de Janeiro",
-    "Rua 1? de Janeiro",
+    "Rua 1ᵒ de Janeiro",
     "Rua 1º de Janeiro",
     "Rua 1? de Janeiro",
     "Rua 1º de Janeiro",
@@ -67797,8 +67797,8 @@
      ]
     }
    ],
-   "hash": "6aabe0725fb31ae3",
-   "alteradaEm": "2026-11-28T17:37:45.001Z"
+   "hash": "96cbd74b31ae2a77",
+   "alteradaEm": "2026-12-08T21:27:07.114Z"
   },
   {
    "codigo": "120",
@@ -168034,7 +168034,7 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Circular - Term. Aterro (Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -168051,7 +168051,7 @@
     },
     {
      "tipoDia": "sabado",
-     "origem": "Circular - Term. Aterro (Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -168092,7 +168092,7 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Circular - Term. Aterro (Term. Aterro/Udo Deeke/Rua Candelária/Rua Lois Lucas/Divisa Indaial/Norte Shopping/Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -168104,7 +168104,7 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Circular - Term. Aterro (Term. Aterro/ Udo Deeke/ BR 470/ Divisa Indaial/ BR 470/ Marginal Norte Shopping/ Pedro Zimmermann/ Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -168128,7 +168128,7 @@
     },
     {
      "tipoDia": "util",
-     "origem": "Circular - Term. Aterro (Term. Aterro/U. Deeke/ D. Indaial/Trevo Pomerode/Arnold Hemmer Até N° 3.000/BR470/ Pedro Zimmermann/Term. Aterro)",
+     "origem": "Circular - Term. Aterro (Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro)",
      "terminal": null,
      "saidas": [
       {
@@ -169447,9 +169447,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro",
      "origens": [
-      "Circular - Term. Aterro (Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro)"
+      "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 22216,
@@ -169928,7 +169928,7 @@
       {
        "pontoId": "sco1",
        "distanciaM": 22216,
-       "segundos": 3354
+       "segundos": 3220
       }
      ]
     },
@@ -172373,9 +172373,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/Udo Deeke/Rua Candelária/Rua Lois Lucas/Divisa Indaial/Norte Shopping/Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro",
      "origens": [
-      "Circular - Term. Aterro (Term. Aterro/Udo Deeke/Rua Candelária/Rua Lois Lucas/Divisa Indaial/Norte Shopping/Term. Aterro)"
+      "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 23249,
@@ -172781,8 +172781,8 @@
        -26.86321
       ],
       [
-       -49.08824,
-       -26.8633
+       -49.08826,
+       -26.86332
       ],
       [
        -49.08672,
@@ -172870,17 +172870,17 @@
       {
        "pontoId": "sco1",
        "distanciaM": 23249,
-       "segundos": 3239
+       "segundos": 3119
       }
      ]
     },
     {
-     "nome": "Term. Aterro/ Udo Deeke/ BR 470/ Divisa Indaial/ BR 470/ Marginal Norte Shopping/ Pedro Zimmermann/ Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro",
      "origens": [
-      "Circular - Term. Aterro (Term. Aterro/ Udo Deeke/ BR 470/ Divisa Indaial/ BR 470/ Marginal Norte Shopping/ Pedro Zimmermann/ Term. Aterro)"
+      "Circular - Term. Aterro (Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22212,
+     "comprimentoM": 22213,
      "coordenadas": [
       [
        -49.09537,
@@ -173267,12 +173267,12 @@
        -26.86324
       ],
       [
-       -49.08824,
-       -26.8633
+       -49.08785,
+       -26.86338
       ],
       [
-       -49.08711,
-       -26.86335
+       -49.0862,
+       -26.86325
       ],
       [
        -49.08511,
@@ -173359,7 +173359,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22212,
+       "distanciaM": 22213,
        "segundos": 3355
       }
      ]
@@ -173792,9 +173792,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/U. Deeke/ D. Indaial/Trevo Pomerode/Arnold Hemmer Até N° 3.000/BR470/ Pedro Zimmermann/Term. Aterro",
+     "nome": "Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro",
      "origens": [
-      "Circular - Term. Aterro (Term. Aterro/U. Deeke/ D. Indaial/Trevo Pomerode/Arnold Hemmer Até N° 3.000/BR470/ Pedro Zimmermann/Term. Aterro)"
+      "Circular - Term. Aterro (Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 28534,
@@ -174505,7 +174505,7 @@
       {
        "pontoId": "sco1",
        "distanciaM": 28534,
-       "segundos": 3566
+       "segundos": 3443
       }
      ]
     },
@@ -176402,9 +176402,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro",
      "origens": [
-      "Term. Aterro (Term. Aterro/ Udo Deeke/ Divisa Indaial/ Norte Shopping/ Term. Aterro)"
+      "Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 22216,
@@ -176883,7 +176883,7 @@
       {
        "pontoId": "sco1",
        "distanciaM": 22216,
-       "segundos": 3354
+       "segundos": 3220
       }
      ]
     },
@@ -179328,9 +179328,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/Udo Deeke/Rua Candelária/Rua Lois Lucas/Divisa Indaial/Norte Shopping/Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro",
      "origens": [
-      "Term. Aterro (Term. Aterro/Udo Deeke/Rua Candelária/Rua Lois Lucas/Divisa Indaial/Norte Shopping/Term. Aterro)"
+      "Term. Aterro (Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 23249,
@@ -179736,8 +179736,8 @@
        -26.86321
       ],
       [
-       -49.08824,
-       -26.8633
+       -49.08826,
+       -26.86332
       ],
       [
        -49.08672,
@@ -179825,17 +179825,17 @@
       {
        "pontoId": "sco1",
        "distanciaM": 23249,
-       "segundos": 3239
+       "segundos": 3119
       }
      ]
     },
     {
-     "nome": "Term. Aterro/ Udo Deeke/ BR 470/ Divisa Indaial/ BR 470/ Marginal Norte Shopping/ Pedro Zimmermann/ Term. Aterro",
+     "nome": "Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro",
      "origens": [
-      "Term. Aterro (Term. Aterro/ Udo Deeke/ BR 470/ Divisa Indaial/ BR 470/ Marginal Norte Shopping/ Pedro Zimmermann/ Term. Aterro)"
+      "Term. Aterro (Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22212,
+     "comprimentoM": 22213,
      "coordenadas": [
       [
        -49.09537,
@@ -180222,12 +180222,12 @@
        -26.86324
       ],
       [
-       -49.08824,
-       -26.8633
+       -49.08785,
+       -26.86338
       ],
       [
-       -49.08711,
-       -26.86335
+       -49.0862,
+       -26.86325
       ],
       [
        -49.08511,
@@ -180314,7 +180314,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22212,
+       "distanciaM": 22213,
        "segundos": 3355
       }
      ]
@@ -180747,9 +180747,9 @@
      ]
     },
     {
-     "nome": "Term. Aterro/U. Deeke/ D. Indaial/Trevo Pomerode/Arnold Hemmer Até N° 3.000/BR470/ Pedro Zimmermann/Term. Aterro",
+     "nome": "Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro",
      "origens": [
-      "Term. Aterro (Term. Aterro/U. Deeke/ D. Indaial/Trevo Pomerode/Arnold Hemmer Até N° 3.000/BR470/ Pedro Zimmermann/Term. Aterro)"
+      "Term. Aterro (Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
      "comprimentoM": 28534,
@@ -181460,13 +181460,13 @@
       {
        "pontoId": "sco1",
        "distanciaM": 28534,
-       "segundos": 3566
+       "segundos": 3443
       }
      ]
     }
    ],
-   "hash": "5e5a1df78c671ae2",
-   "alteradaEm": "2026-11-27T19:03:09.898Z"
+   "hash": "aeb0e0f5dbd1202e",
+   "alteradaEm": "2026-12-08T21:27:07.114Z"
   },
   {
    "codigo": "155",
