@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "blumenau",
  "fonte": "https://bus2.info/reports/2you/5f1lx",
- "coletadoEm": "2026-12-10T00:27:34.085Z",
+ "coletadoEm": "2026-12-11T02:43:06.740Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -169452,7 +169452,7 @@
       "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22188,
+     "comprimentoM": 22178,
      "coordenadas": [
       [
        -49.09536,
@@ -169899,8 +169899,12 @@
        -26.87087
       ],
       [
-       -49.09609,
-       -26.87076
+       -49.09592,
+       -26.87083
+      ],
+      [
+       -49.09591,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -169911,7 +169915,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22168,
+       "distanciaM": 22178,
        "segundos": 3220
       }
      ]
@@ -172362,7 +172366,7 @@
       "Circular - Term. Aterro (Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 23220,
+     "comprimentoM": 23211,
      "coordenadas": [
       [
        -49.09533,
@@ -172813,20 +172817,24 @@
        -26.87102
       ],
       [
-       -49.09438,
-       -26.87125
+       -49.09424,
+       -26.87123
       ],
       [
-       -49.09479,
-       -26.87116
+       -49.09466,
+       -26.87122
       ],
       [
        -49.09499,
        -26.87087
       ],
       [
-       -49.09608,
-       -26.87077
+       -49.09592,
+       -26.87083
+      ],
+      [
+       -49.09592,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -172837,7 +172845,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 23201,
+       "distanciaM": 23211,
        "segundos": 3119
       }
      ]
@@ -172848,7 +172856,7 @@
       "Circular - Term. Aterro (Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22187,
+     "comprimentoM": 22199,
      "coordenadas": [
       [
        -49.09537,
@@ -173115,20 +173123,12 @@
        -26.88386
       ],
       [
-       -49.15132,
-       -26.88395
+       -49.15078,
+       -26.88405
       ],
       [
-       -49.14889,
-       -26.88425
-      ],
-      [
-       -49.14744,
-       -26.88425
-      ],
-      [
-       -49.14622,
-       -26.88398
+       -49.14813,
+       -26.88428
       ],
       [
        -49.14495,
@@ -173315,8 +173315,16 @@
        -26.87087
       ],
       [
+       -49.09602,
+       -26.87082
+      ],
+      [
        -49.09609,
        -26.87074
+      ],
+      [
+       -49.09598,
+       -26.87069
       ]
      ],
      "pontos": [
@@ -173327,7 +173335,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22165,
+       "distanciaM": 22199,
        "segundos": 3355
       }
      ]
@@ -173765,7 +173773,7 @@
       "Circular - Term. Aterro (Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 28500,
+     "comprimentoM": 28495,
      "coordenadas": [
       [
        -49.09537,
@@ -173948,7 +173956,15 @@
        -26.87466
       ],
       [
-       -49.1842,
+       -49.18323,
+       -26.87437
+      ],
+      [
+       -49.18397,
+       -26.87428
+      ],
+      [
+       -49.18409,
        -26.87415
       ],
       [
@@ -174184,12 +174200,16 @@
        -26.89575
       ],
       [
-       -49.14788,
-       -26.89586
+       -49.14766,
+       -26.89583
       ],
       [
        -49.14708,
        -26.89561
+      ],
+      [
+       -49.14654,
+       -26.89503
       ],
       [
        -49.14577,
@@ -174444,8 +174464,12 @@
        -26.87089
       ],
       [
-       -49.09606,
-       -26.87082
+       -49.09591,
+       -26.87083
+      ],
+      [
+       -49.09591,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -174456,7 +174480,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 28486,
+       "distanciaM": 28495,
        "segundos": 3443
       }
      ]
@@ -176359,7 +176383,7 @@
       "Term. Aterro (Term. Aterro / Udo Deeke / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22188,
+     "comprimentoM": 22178,
      "coordenadas": [
       [
        -49.09536,
@@ -176806,8 +176830,12 @@
        -26.87087
       ],
       [
-       -49.09609,
-       -26.87076
+       -49.09592,
+       -26.87083
+      ],
+      [
+       -49.09591,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -176818,7 +176846,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22168,
+       "distanciaM": 22178,
        "segundos": 3220
       }
      ]
@@ -179269,7 +179297,7 @@
       "Term. Aterro (Term. Aterro / Udo Deeke / Rua Candelária / Rua Lois Lucas / Divisa Indaial / Norte Shopping / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 23220,
+     "comprimentoM": 23211,
      "coordenadas": [
       [
        -49.09533,
@@ -179720,20 +179748,24 @@
        -26.87102
       ],
       [
-       -49.09438,
-       -26.87125
+       -49.09424,
+       -26.87123
       ],
       [
-       -49.09479,
-       -26.87116
+       -49.09466,
+       -26.87122
       ],
       [
        -49.09499,
        -26.87087
       ],
       [
-       -49.09608,
-       -26.87077
+       -49.09592,
+       -26.87083
+      ],
+      [
+       -49.09592,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -179744,7 +179776,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 23201,
+       "distanciaM": 23211,
        "segundos": 3119
       }
      ]
@@ -179755,7 +179787,7 @@
       "Term. Aterro (Term. Aterro / Udo Deeke / BR 470 / Divisa Indaial / BR 470 / Marginal Norte Shopping / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 22187,
+     "comprimentoM": 22199,
      "coordenadas": [
       [
        -49.09537,
@@ -180022,20 +180054,12 @@
        -26.88386
       ],
       [
-       -49.15132,
-       -26.88395
+       -49.15078,
+       -26.88405
       ],
       [
-       -49.14889,
-       -26.88425
-      ],
-      [
-       -49.14744,
-       -26.88425
-      ],
-      [
-       -49.14622,
-       -26.88398
+       -49.14813,
+       -26.88428
       ],
       [
        -49.14495,
@@ -180222,8 +180246,16 @@
        -26.87087
       ],
       [
+       -49.09602,
+       -26.87082
+      ],
+      [
        -49.09609,
        -26.87074
+      ],
+      [
+       -49.09598,
+       -26.87069
       ]
      ],
      "pontos": [
@@ -180234,7 +180266,7 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 22165,
+       "distanciaM": 22199,
        "segundos": 3355
       }
      ]
@@ -180672,7 +180704,7 @@
       "Term. Aterro (Term. Aterro / U. Deeke / D. Indaial / Trevo Pomerode / Arnold Hemmer Até N° 3.000 / BR470 / Pedro Zimmermann / Term. Aterro)"
      ],
      "terminal": null,
-     "comprimentoM": 28500,
+     "comprimentoM": 28495,
      "coordenadas": [
       [
        -49.09537,
@@ -180855,7 +180887,15 @@
        -26.87466
       ],
       [
-       -49.1842,
+       -49.18323,
+       -26.87437
+      ],
+      [
+       -49.18397,
+       -26.87428
+      ],
+      [
+       -49.18409,
        -26.87415
       ],
       [
@@ -181091,12 +181131,16 @@
        -26.89575
       ],
       [
-       -49.14788,
-       -26.89586
+       -49.14766,
+       -26.89583
       ],
       [
        -49.14708,
        -26.89561
+      ],
+      [
+       -49.14654,
+       -26.89503
       ],
       [
        -49.14577,
@@ -181351,8 +181395,12 @@
        -26.87089
       ],
       [
-       -49.09606,
-       -26.87082
+       -49.09591,
+       -26.87083
+      ],
+      [
+       -49.09591,
+       -26.87074
       ]
      ],
      "pontos": [
@@ -181363,14 +181411,14 @@
       },
       {
        "pontoId": "sco1",
-       "distanciaM": 28486,
+       "distanciaM": 28495,
        "segundos": 3443
       }
      ]
     }
    ],
-   "hash": "538b7d2a667e5fd8",
-   "alteradaEm": "2026-12-10T00:11:04.045Z"
+   "hash": "d979c610fbaf279c",
+   "alteradaEm": "2026-12-11T02:43:06.740Z"
   },
   {
    "codigo": "155",
