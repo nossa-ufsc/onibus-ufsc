@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "florianopolis",
  "fonte": "https://www.consorciofenix.com.br/horarios",
- "coletadoEm": "2026-12-13T01:35:40.479Z",
+ "coletadoEm": "2026-12-14T01:04:32.414Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -3357,11 +3357,11 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 18361,
+     "comprimentoM": 18375,
      "coordenadas": [
       [
-       -48.55359,
-       -27.59836
+       -48.55353,
+       -27.59848
       ],
       [
        -48.55388,
@@ -3875,39 +3875,39 @@
      "pontos": [
       {
        "pontoId": "s2rn",
-       "distanciaM": 6630,
-       "segundos": 992
+       "distanciaM": 6645,
+       "segundos": 1022
       },
       {
        "pontoId": "s2rp",
-       "distanciaM": 6870,
-       "segundos": 1030
+       "distanciaM": 6885,
+       "segundos": 1060
       },
       {
        "pontoId": "s2rr",
-       "distanciaM": 7134,
-       "segundos": 1072
+       "distanciaM": 7149,
+       "segundos": 1102
       },
       {
        "pontoId": "s2q6",
-       "distanciaM": 8386,
-       "segundos": 1270
+       "distanciaM": 8400,
+       "segundos": 1300
       },
       {
        "pontoId": "s2qa",
-       "distanciaM": 8724,
-       "segundos": 1322
+       "distanciaM": 8738,
+       "segundos": 1352
       },
       {
        "pontoId": "s2qc",
-       "distanciaM": 8901,
-       "segundos": 1350
+       "distanciaM": 8916,
+       "segundos": 1380
       }
      ]
     }
    ],
-   "hash": "e1a1e613128407c3",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "555b37ba52704af5",
+   "alteradaEm": "2026-12-14T01:04:32.414Z"
   },
   {
    "codigo": "137",
@@ -5530,11 +5530,11 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 18334,
+     "comprimentoM": 18347,
      "coordenadas": [
       [
-       -48.55359,
-       -27.59836
+       -48.55353,
+       -27.59847
       ],
       [
        -48.55388,
@@ -6080,59 +6080,59 @@
      "pontos": [
       {
        "pontoId": "s3gp",
-       "distanciaM": 6553,
-       "segundos": 979
+       "distanciaM": 6566,
+       "segundos": 1009
       },
       {
        "pontoId": "s3gq",
-       "distanciaM": 6815,
-       "segundos": 1020
+       "distanciaM": 6829,
+       "segundos": 1050
       },
       {
        "pontoId": "s3gs",
-       "distanciaM": 7214,
-       "segundos": 1083
+       "distanciaM": 7228,
+       "segundos": 1113
       },
       {
        "pontoId": "s3gk",
-       "distanciaM": 7472,
-       "segundos": 1123
+       "distanciaM": 7485,
+       "segundos": 1153
       },
       {
        "pontoId": "s3gj",
-       "distanciaM": 7760,
-       "segundos": 1168
+       "distanciaM": 7774,
+       "segundos": 1198
       },
       {
        "pontoId": "s2sk",
-       "distanciaM": 7943,
-       "segundos": 1197
+       "distanciaM": 7957,
+       "segundos": 1227
       },
       {
        "pontoId": "s3gt",
-       "distanciaM": 8188,
-       "segundos": 1235
+       "distanciaM": 8201,
+       "segundos": 1265
       },
       {
        "pontoId": "s2pn",
-       "distanciaM": 8576,
-       "segundos": 1296
+       "distanciaM": 8589,
+       "segundos": 1326
       },
       {
        "pontoId": "s2tf",
-       "distanciaM": 9134,
-       "segundos": 1384
+       "distanciaM": 9148,
+       "segundos": 1414
       },
       {
        "pontoId": "s2tg",
-       "distanciaM": 9237,
-       "segundos": 1400
+       "distanciaM": 9251,
+       "segundos": 1430
       }
      ]
     }
    ],
-   "hash": "2efc2317c7accfdf",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "3d0d4165394bc18a",
+   "alteradaEm": "2026-12-14T01:04:32.414Z"
   },
   {
    "codigo": "154",
@@ -6643,11 +6643,11 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 13168,
+     "comprimentoM": 13181,
      "coordenadas": [
       [
-       -48.55358,
-       -27.59836
+       -48.55353,
+       -27.59847
       ],
       [
        -48.55387,
@@ -7021,29 +7021,29 @@
      "pontos": [
       {
        "pontoId": "s2s2",
-       "distanciaM": 6830,
-       "segundos": 930
+       "distanciaM": 6843,
+       "segundos": 959
       },
       {
        "pontoId": "s3gp",
-       "distanciaM": 7105,
-       "segundos": 972
+       "distanciaM": 7118,
+       "segundos": 1001
       },
       {
        "pontoId": "s3gq",
-       "distanciaM": 7357,
-       "segundos": 1012
+       "distanciaM": 7370,
+       "segundos": 1041
       },
       {
        "pontoId": "s3gs",
-       "distanciaM": 7762,
-       "segundos": 1074
+       "distanciaM": 7775,
+       "segundos": 1103
       }
      ]
     }
    ],
-   "hash": "2baff059d11fb836",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "20afb279e7f84b83",
+   "alteradaEm": "2026-12-14T01:04:32.414Z"
   },
   {
    "codigo": "164",
