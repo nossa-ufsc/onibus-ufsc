@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "florianopolis",
  "fonte": "https://www.consorciofenix.com.br/horarios",
- "coletadoEm": "2026-12-14T01:11:56.605Z",
+ "coletadoEm": "2026-12-15T06:47:28.230Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -3357,11 +3357,11 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 18375,
+     "comprimentoM": 18367,
      "coordenadas": [
       [
        -48.55353,
-       -27.59848
+       -27.59847
       ],
       [
        -48.55388,
@@ -3868,46 +3868,46 @@
        -27.59997
       ],
       [
-       -48.55319,
-       -27.59913
+       -48.55315,
+       -27.59918
       ]
      ],
      "pontos": [
       {
        "pontoId": "s2rn",
-       "distanciaM": 6645,
+       "distanciaM": 6644,
        "segundos": 1022
       },
       {
        "pontoId": "s2rp",
-       "distanciaM": 6885,
+       "distanciaM": 6884,
        "segundos": 1060
       },
       {
        "pontoId": "s2rr",
-       "distanciaM": 7149,
+       "distanciaM": 7148,
        "segundos": 1102
       },
       {
        "pontoId": "s2q6",
-       "distanciaM": 8400,
+       "distanciaM": 8399,
        "segundos": 1300
       },
       {
        "pontoId": "s2qa",
-       "distanciaM": 8738,
+       "distanciaM": 8737,
        "segundos": 1352
       },
       {
        "pontoId": "s2qc",
-       "distanciaM": 8916,
+       "distanciaM": 8915,
        "segundos": 1380
       }
      ]
     }
    ],
-   "hash": "555b37ba52704af5",
-   "alteradaEm": "2026-12-14T01:04:32.414Z"
+   "hash": "e56776719746b916",
+   "alteradaEm": "2026-12-15T06:47:28.230Z"
   },
   {
    "codigo": "137",
@@ -5530,7 +5530,7 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 18347,
+     "comprimentoM": 18339,
      "coordenadas": [
       [
        -48.55353,
@@ -6073,8 +6073,8 @@
        -27.60001
       ],
       [
-       -48.5532,
-       -27.59912
+       -48.55315,
+       -27.59918
       ]
      ],
      "pontos": [
@@ -6131,8 +6131,8 @@
      ]
     }
    ],
-   "hash": "3d0d4165394bc18a",
-   "alteradaEm": "2026-12-14T01:04:32.414Z"
+   "hash": "91c472a55c26611e",
+   "alteradaEm": "2026-12-15T06:47:28.230Z"
   },
   {
    "codigo": "154",
@@ -6643,7 +6643,7 @@
       "TICEN - Plataforma A - Box 8"
      ],
      "terminal": "TICEN",
-     "comprimentoM": 13181,
+     "comprimentoM": 13173,
      "coordenadas": [
       [
        -48.55353,
@@ -7014,8 +7014,8 @@
        -27.59997
       ],
       [
-       -48.55318,
-       -27.59912
+       -48.55314,
+       -27.59918
       ]
      ],
      "pontos": [
@@ -7042,8 +7042,8 @@
      ]
     }
    ],
-   "hash": "20afb279e7f84b83",
-   "alteradaEm": "2026-12-14T01:04:32.414Z"
+   "hash": "3a29e457baefa1f9",
+   "alteradaEm": "2026-12-15T06:47:28.230Z"
   },
   {
    "codigo": "164",
@@ -15322,6 +15322,11 @@
        "hora": "22:40",
        "acessivel": true,
        "previsto": false
+      },
+      {
+       "hora": "23:30",
+       "acessivel": true,
+       "previsto": true
       }
      ]
     },
@@ -15494,6 +15499,11 @@
        "hora": "22:31",
        "acessivel": true,
        "previsto": false
+      },
+      {
+       "hora": "23:30",
+       "acessivel": true,
+       "previsto": true
       }
      ]
     }
@@ -15956,8 +15966,8 @@
      ]
     }
    ],
-   "hash": "e2d43d782d710e12",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "daa2217e854a619f",
+   "alteradaEm": "2026-12-15T06:47:28.230Z"
   },
   {
    "codigo": "235",
