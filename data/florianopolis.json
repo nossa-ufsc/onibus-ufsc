@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "florianopolis",
  "fonte": "https://www.consorciofenix.com.br/horarios",
- "coletadoEm": "2026-12-19T15:09:11.940Z",
+ "coletadoEm": "2026-12-20T15:17:26.133Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -6535,7 +6535,7 @@
        "previsto": false
       },
       {
-       "hora": "14:20",
+       "hora": "14:18",
        "acessivel": true,
        "previsto": false
       },
@@ -6545,12 +6545,12 @@
        "previsto": false
       },
       {
-       "hora": "15:30",
+       "hora": "15:40",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:20",
+       "hora": "16:22",
        "acessivel": true,
        "previsto": false
       },
@@ -6565,7 +6565,7 @@
        "previsto": false
       },
       {
-       "hora": "18:20",
+       "hora": "18:15",
        "acessivel": true,
        "previsto": false
       },
@@ -7042,8 +7042,8 @@
      ]
     }
    ],
-   "hash": "3a29e457baefa1f9",
-   "alteradaEm": "2026-12-15T06:47:28.230Z"
+   "hash": "522e472030919c93",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   },
   {
    "codigo": "164",
@@ -7381,47 +7381,47 @@
        "previsto": false
       },
       {
-       "hora": "12:34",
+       "hora": "12:32",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:32",
+       "hora": "13:33",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:32",
+       "hora": "14:35",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:38",
+       "hora": "15:39",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:54",
+       "hora": "16:55",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:54",
+       "hora": "17:55",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:43",
+       "hora": "18:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:53",
+       "hora": "19:55",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:52",
+       "hora": "20:53",
        "acessivel": true,
        "previsto": false
       },
@@ -8612,8 +8612,8 @@
      ]
     }
    ],
-   "hash": "42bb5c80ba23c578",
-   "alteradaEm": "2026-12-19T15:02:05.167Z"
+   "hash": "a2671b92b65dc96f",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   },
   {
    "codigo": "176",
@@ -11050,22 +11050,22 @@
        "previsto": false
       },
       {
-       "hora": "07:11",
+       "hora": "07:10",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:22",
+       "hora": "09:23",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:03",
+       "hora": "12:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:17",
+       "hora": "13:18",
        "acessivel": true,
        "previsto": false
       },
@@ -11075,7 +11075,7 @@
        "previsto": false
       },
       {
-       "hora": "17:28",
+       "hora": "17:30",
        "acessivel": true,
        "previsto": false
       },
@@ -11085,12 +11085,12 @@
        "previsto": false
       },
       {
-       "hora": "22:11",
+       "hora": "22:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "23:42",
+       "hora": "23:43",
        "acessivel": true,
        "previsto": false
       }
@@ -11875,8 +11875,8 @@
      ]
     }
    ],
-   "hash": "ffd04c01c792ca87",
-   "alteradaEm": "2026-12-19T15:02:05.167Z"
+   "hash": "94040734c10154ea",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   },
   {
    "codigo": "180",
@@ -15322,6 +15322,11 @@
        "hora": "22:39",
        "acessivel": true,
        "previsto": false
+      },
+      {
+       "hora": "23:30",
+       "acessivel": true,
+       "previsto": true
       }
      ]
     },
@@ -15331,12 +15336,12 @@
      "terminal": "TITRI",
      "saidas": [
       {
-       "hora": "06:23",
+       "hora": "06:21",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:14",
+       "hora": "07:17",
        "acessivel": true,
        "previsto": false
       },
@@ -15351,52 +15356,52 @@
        "previsto": false
       },
       {
-       "hora": "08:34",
+       "hora": "08:32",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:05",
+       "hora": "09:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:34",
+       "hora": "09:33",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:04",
+       "hora": "10:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:33",
+       "hora": "10:31",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:03",
+       "hora": "11:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:33",
+       "hora": "11:32",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:03",
+       "hora": "12:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:34",
+       "hora": "12:32",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:03",
+       "hora": "13:02",
        "acessivel": true,
        "previsto": false
       },
@@ -15406,77 +15411,77 @@
        "previsto": false
       },
       {
-       "hora": "14:07",
+       "hora": "14:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:33",
+       "hora": "14:31",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:03",
+       "hora": "15:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:33",
+       "hora": "15:31",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:04",
+       "hora": "16:03",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:44",
+       "hora": "16:34",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:12",
+       "hora": "17:17",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:42",
+       "hora": "17:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:13",
+       "hora": "18:20",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:35",
+       "hora": "18:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:05",
+       "hora": "19:21",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:34",
+       "hora": "19:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:03",
+       "hora": "20:10",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:32",
+       "hora": "20:37",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:01",
+       "hora": "21:02",
        "acessivel": true,
        "previsto": false
       },
@@ -15491,14 +15496,9 @@
        "previsto": false
       },
       {
-       "hora": "22:31",
+       "hora": "22:29",
        "acessivel": true,
        "previsto": false
-      },
-      {
-       "hora": "23:30",
-       "acessivel": true,
-       "previsto": true
       }
      ]
     }
@@ -15961,8 +15961,8 @@
      ]
     }
    ],
-   "hash": "06fbc805659dc9b6",
-   "alteradaEm": "2026-12-19T15:02:05.167Z"
+   "hash": "89a6f3ef05a66f8d",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   },
   {
    "codigo": "235",
@@ -19754,7 +19754,7 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "07:14",
+       "hora": "07:13",
        "acessivel": true,
        "previsto": false
       },
@@ -19764,17 +19764,17 @@
        "previsto": false
       },
       {
-       "hora": "08:34",
+       "hora": "08:35",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:10",
+       "hora": "09:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:45",
+       "hora": "10:44",
        "acessivel": true,
        "previsto": false
       },
@@ -19784,7 +19784,7 @@
        "previsto": false
       },
       {
-       "hora": "12:07",
+       "hora": "12:05",
        "acessivel": true,
        "previsto": false
       },
@@ -19794,7 +19794,7 @@
        "previsto": false
       },
       {
-       "hora": "13:30",
+       "hora": "13:28",
        "acessivel": true,
        "previsto": false
       },
@@ -19804,12 +19804,12 @@
        "previsto": false
       },
       {
-       "hora": "14:46",
+       "hora": "14:44",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:20",
+       "hora": "15:19",
        "acessivel": true,
        "previsto": false
       },
@@ -19819,17 +19819,17 @@
        "previsto": false
       },
       {
-       "hora": "17:48",
+       "hora": "17:46",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:48",
+       "hora": "18:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:47",
+       "hora": "19:48",
        "acessivel": true,
        "previsto": false
       }
@@ -20124,8 +20124,8 @@
      ]
     }
    ],
-   "hash": "d7b76a4f1b078b25",
-   "alteradaEm": "2026-12-19T15:02:05.167Z"
+   "hash": "e925bcf532acd9ba",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   },
   {
    "codigo": "845",
@@ -21508,7 +21508,7 @@
        "previsto": false
       },
       {
-       "hora": "10:04",
+       "hora": "10:03",
        "acessivel": true,
        "previsto": false
       },
@@ -21523,17 +21523,17 @@
        "previsto": false
       },
       {
-       "hora": "14:34",
+       "hora": "14:33",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:03",
+       "hora": "16:04",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:34",
+       "hora": "17:37",
        "acessivel": true,
        "previsto": false
       },
@@ -21548,7 +21548,7 @@
        "previsto": false
       },
       {
-       "hora": "22:25",
+       "hora": "22:26",
        "acessivel": true,
        "previsto": false
       }
@@ -22889,8 +22889,8 @@
      ]
     }
    ],
-   "hash": "db25c900d9abc8dc",
-   "alteradaEm": "2026-12-19T15:02:05.167Z"
+   "hash": "b2a1b4a067048047",
+   "alteradaEm": "2026-12-20T15:17:26.133Z"
   }
  ]
 }
