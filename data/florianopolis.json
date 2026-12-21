@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "florianopolis",
  "fonte": "https://www.consorciofenix.com.br/horarios",
- "coletadoEm": "2026-12-20T15:27:54.894Z",
+ "coletadoEm": "2026-12-21T19:09:15.606Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -7072,12 +7072,12 @@
        "previsto": false
       },
       {
-       "hora": "06:55",
+       "hora": "06:54",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:11",
+       "hora": "07:09",
        "acessivel": true,
        "previsto": false
       },
@@ -7087,7 +7087,7 @@
        "previsto": false
       },
       {
-       "hora": "07:36",
+       "hora": "07:34",
        "acessivel": true,
        "previsto": false
       },
@@ -7097,77 +7097,77 @@
        "previsto": false
       },
       {
-       "hora": "08:07",
+       "hora": "08:04",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:26",
+       "hora": "08:22",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:07",
+       "hora": "09:08",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:42",
+       "hora": "09:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:06",
+       "hora": "10:07",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:48",
+       "hora": "10:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:08",
+       "hora": "11:06",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:44",
+       "hora": "11:42",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:23",
+       "hora": "12:20",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:47",
+       "hora": "12:44",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:25",
+       "hora": "13:16",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:51",
+       "hora": "13:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:14",
+       "hora": "14:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:49",
+       "hora": "14:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:29",
+       "hora": "15:30",
        "acessivel": true,
        "previsto": false
       },
@@ -7177,37 +7177,37 @@
        "previsto": false
       },
       {
-       "hora": "16:41",
+       "hora": "16:40",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:12",
+       "hora": "17:05",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:28",
+       "hora": "17:23",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:13",
+       "hora": "18:04",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:56",
+       "hora": "18:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:18",
+       "hora": "19:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:51",
+       "hora": "19:50",
        "acessivel": true,
        "previsto": false
       },
@@ -7222,17 +7222,17 @@
        "previsto": false
       },
       {
-       "hora": "21:15",
+       "hora": "21:13",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:00",
+       "hora": "21:59",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:58",
+       "hora": "22:57",
        "acessivel": true,
        "previsto": false
       },
@@ -8612,8 +8612,8 @@
      ]
     }
    ],
-   "hash": "a2671b92b65dc96f",
-   "alteradaEm": "2026-12-20T15:17:26.133Z"
+   "hash": "f181ad673dbadf00",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "176",
@@ -8627,7 +8627,7 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "08:28",
+       "hora": "08:22",
        "acessivel": true,
        "previsto": false
       },
@@ -8637,22 +8637,22 @@
        "previsto": false
       },
       {
-       "hora": "13:08",
+       "hora": "13:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:53",
+       "hora": "14:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:26",
+       "hora": "16:21",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:30",
+       "hora": "19:20",
        "acessivel": true,
        "previsto": false
       }
@@ -10248,8 +10248,8 @@
      ]
     }
    ],
-   "hash": "2310a0ef77e1f833",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "7b7b26b1f32665ea",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "177",
@@ -10268,87 +10268,87 @@
        "previsto": false
       },
       {
-       "hora": "08:03",
+       "hora": "07:58",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:29",
+       "hora": "08:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:14",
+       "hora": "09:11",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:05",
+       "hora": "10:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:02",
+       "hora": "11:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:10",
+       "hora": "12:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:13",
+       "hora": "13:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:09",
+       "hora": "14:07",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:05",
+       "hora": "15:03",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:07",
+       "hora": "16:04",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:58",
+       "hora": "16:55",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:36",
+       "hora": "17:34",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:50",
+       "hora": "18:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:47",
+       "hora": "19:46",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:25",
+       "hora": "20:22",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:06",
+       "hora": "21:04",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:11",
+       "hora": "22:07",
        "acessivel": true,
        "previsto": false
       }
@@ -10816,8 +10816,8 @@
      ]
     }
    ],
-   "hash": "453c32de4ef92795",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "c07ceafa38f3a797",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "179",
@@ -10831,17 +10831,17 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "05:55",
+       "hora": "05:54",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:17",
+       "hora": "06:18",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:32",
+       "hora": "06:33",
        "acessivel": true,
        "previsto": false
       },
@@ -10851,12 +10851,12 @@
        "previsto": false
       },
       {
-       "hora": "07:23",
+       "hora": "07:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:49",
+       "hora": "07:47",
        "acessivel": true,
        "previsto": false
       },
@@ -10881,7 +10881,7 @@
        "previsto": false
       },
       {
-       "hora": "12:24",
+       "hora": "12:22",
        "acessivel": true,
        "previsto": false
       },
@@ -10891,7 +10891,7 @@
        "previsto": false
       },
       {
-       "hora": "13:35",
+       "hora": "13:33",
        "acessivel": true,
        "previsto": false
       },
@@ -10901,77 +10901,77 @@
        "previsto": false
       },
       {
-       "hora": "15:48",
+       "hora": "15:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:28",
+       "hora": "16:26",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:51",
+       "hora": "16:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:06",
+       "hora": "17:03",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:35",
+       "hora": "17:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:57",
+       "hora": "17:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:12",
+       "hora": "18:06",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:22",
+       "hora": "18:14",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:38",
+       "hora": "18:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:56",
+       "hora": "18:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:13",
+       "hora": "19:10",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:34",
+       "hora": "19:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:08",
+       "hora": "20:05",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:47",
+       "hora": "20:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:40",
+       "hora": "21:39",
        "acessivel": true,
        "previsto": false
       },
@@ -11875,8 +11875,8 @@
      ]
     }
    ],
-   "hash": "94040734c10154ea",
-   "alteradaEm": "2026-12-20T15:17:26.133Z"
+   "hash": "a28ba7f5bfeecabd",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "180",
@@ -12040,7 +12040,7 @@
        "previsto": false
       },
       {
-       "hora": "16:45",
+       "hora": "16:40",
        "acessivel": true,
        "previsto": false
       },
@@ -12055,7 +12055,7 @@
        "previsto": false
       },
       {
-       "hora": "17:40",
+       "hora": "17:36",
        "acessivel": true,
        "previsto": false
       },
@@ -12070,7 +12070,7 @@
        "previsto": false
       },
       {
-       "hora": "18:42",
+       "hora": "18:44",
        "acessivel": true,
        "previsto": false
       },
@@ -12907,8 +12907,8 @@
      ]
     }
    ],
-   "hash": "35be8a189b573c74",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "e595365085455f2b",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "188",
@@ -12932,67 +12932,47 @@
        "previsto": false
       },
       {
-       "hora": "06:26",
+       "hora": "06:30",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:37",
+       "hora": "06:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:46",
+       "hora": "07:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:55",
+       "hora": "07:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:03",
+       "hora": "07:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:11",
+       "hora": "07:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:19",
+       "hora": "07:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:28",
+       "hora": "08:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:37",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:46",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:54",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "08:04",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "08:14",
+       "hora": "08:12",
        "acessivel": true,
        "previsto": false
       },
@@ -13002,42 +12982,32 @@
        "previsto": false
       },
       {
-       "hora": "08:34",
+       "hora": "08:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:44",
+       "hora": "08:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:54",
+       "hora": "09:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:04",
+       "hora": "09:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:14",
+       "hora": "09:30",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:24",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "09:36",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "09:48",
+       "hora": "09:45",
        "acessivel": true,
        "previsto": false
       },
@@ -13062,72 +13032,37 @@
        "previsto": false
       },
       {
-       "hora": "10:55",
+       "hora": "11:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:05",
+       "hora": "11:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:11",
+       "hora": "11:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:17",
+       "hora": "11:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:23",
+       "hora": "11:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:29",
+       "hora": "12:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:35",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "11:41",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "11:47",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "11:53",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "11:59",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "12:05",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "12:11",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "12:17",
+       "hora": "12:12",
        "acessivel": true,
        "previsto": false
       },
@@ -13137,17 +13072,12 @@
        "previsto": false
       },
       {
-       "hora": "12:30",
+       "hora": "12:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:40",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "12:50",
+       "hora": "12:48",
        "acessivel": true,
        "previsto": false
       },
@@ -13157,22 +13087,17 @@
        "previsto": false
       },
       {
-       "hora": "13:12",
+       "hora": "13:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:24",
+       "hora": "13:30",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:36",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "13:48",
+       "hora": "13:45",
        "acessivel": true,
        "previsto": false
       },
@@ -13202,12 +13127,7 @@
        "previsto": false
       },
       {
-       "hora": "15:10",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:20",
+       "hora": "15:15",
        "acessivel": true,
        "previsto": false
       },
@@ -13217,12 +13137,7 @@
        "previsto": false
       },
       {
-       "hora": "15:40",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:50",
+       "hora": "15:45",
        "acessivel": true,
        "previsto": false
       },
@@ -13232,17 +13147,12 @@
        "previsto": false
       },
       {
-       "hora": "16:09",
+       "hora": "16:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:18",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:27",
+       "hora": "16:24",
        "acessivel": true,
        "previsto": false
       },
@@ -13252,37 +13162,22 @@
        "previsto": false
       },
       {
-       "hora": "16:45",
+       "hora": "16:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:54",
+       "hora": "17:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:01",
+       "hora": "17:12",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:15",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:22",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:29",
+       "hora": "17:24",
        "acessivel": true,
        "previsto": false
       },
@@ -13292,37 +13187,22 @@
        "previsto": false
       },
       {
-       "hora": "17:43",
+       "hora": "17:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:50",
+       "hora": "18:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:59",
+       "hora": "18:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:18",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:28",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:35",
+       "hora": "18:30",
        "acessivel": true,
        "previsto": false
       },
@@ -13332,12 +13212,7 @@
        "previsto": false
       },
       {
-       "hora": "18:55",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:05",
+       "hora": "19:00",
        "acessivel": true,
        "previsto": false
       },
@@ -13382,12 +13257,7 @@
        "previsto": false
       },
       {
-       "hora": "21:20",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "21:30",
+       "hora": "21:25",
        "acessivel": true,
        "previsto": false
       },
@@ -13397,12 +13267,7 @@
        "previsto": false
       },
       {
-       "hora": "21:50",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "22:05",
+       "hora": "22:00",
        "acessivel": true,
        "previsto": false
       },
@@ -13413,16 +13278,6 @@
       },
       {
        "hora": "22:40",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "23:00",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "23:20",
        "acessivel": true,
        "previsto": false
       }
@@ -13783,8 +13638,8 @@
      ]
     }
    ],
-   "hash": "d4d380d1d8037b88",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "378a7675a68ecdf7",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "191",
@@ -14682,17 +14537,17 @@
        "previsto": false
       },
       {
-       "hora": "06:39",
+       "hora": "06:38",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:44",
+       "hora": "06:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "06:55",
+       "hora": "06:58",
        "acessivel": true,
        "previsto": false
       },
@@ -14702,17 +14557,22 @@
        "previsto": false
       },
       {
-       "hora": "07:28",
+       "hora": "07:26",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:38",
+       "hora": "07:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:50",
+       "hora": "07:48",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
+       "hora": "07:58",
        "acessivel": true,
        "previsto": false
       },
@@ -14722,172 +14582,167 @@
        "previsto": false
       },
       {
-       "hora": "08:20",
+       "hora": "08:18",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:27",
+       "hora": "08:28",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:37",
+       "hora": "08:38",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:48",
+       "hora": "08:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:53",
+       "hora": "09:03",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:08",
+       "hora": "09:13",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:22",
+       "hora": "09:25",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:34",
+       "hora": "09:37",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:39",
+       "hora": "09:49",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:51",
+       "hora": "10:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:02",
+       "hora": "10:10",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:14",
+       "hora": "10:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:26",
+       "hora": "10:39",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:38",
+       "hora": "10:54",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:52",
+       "hora": "11:11",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:07",
+       "hora": "11:28",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:22",
+       "hora": "11:44",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:39",
+       "hora": "11:54",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:48",
+       "hora": "12:03",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:58",
+       "hora": "12:13",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:08",
+       "hora": "12:22",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:19",
+       "hora": "12:33",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:28",
+       "hora": "12:41",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:38",
+       "hora": "12:51",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:50",
+       "hora": "13:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:57",
+       "hora": "13:11",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:07",
+       "hora": "13:21",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:17",
+       "hora": "13:31",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:27",
+       "hora": "13:41",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:37",
+       "hora": "13:51",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:49",
+       "hora": "14:01",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:58",
+       "hora": "14:13",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "14:18",
+       "hora": "14:21",
        "acessivel": true,
        "previsto": false
       },
@@ -14897,52 +14752,52 @@
        "previsto": false
       },
       {
-       "hora": "14:37",
+       "hora": "14:38",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:47",
+       "hora": "14:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:57",
+       "hora": "14:59",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:06",
+       "hora": "15:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:14",
+       "hora": "15:17",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:22",
+       "hora": "15:27",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:28",
+       "hora": "15:38",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:41",
+       "hora": "15:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:57",
+       "hora": "15:59",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:12",
+       "hora": "16:13",
        "acessivel": true,
        "previsto": false
       },
@@ -14952,37 +14807,47 @@
        "previsto": false
       },
       {
+       "hora": "16:33",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
        "hora": "16:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:53",
+       "hora": "16:50",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:01",
+       "hora": "16:58",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:10",
+       "hora": "17:07",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:20",
+       "hora": "17:17",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:32",
+       "hora": "17:25",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:43",
+       "hora": "17:37",
+       "acessivel": true,
+       "previsto": false
+      },
+      {
+       "hora": "17:45",
        "acessivel": true,
        "previsto": false
       },
@@ -14992,62 +14857,62 @@
        "previsto": false
       },
       {
-       "hora": "18:04",
+       "hora": "18:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:13",
+       "hora": "18:14",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:23",
+       "hora": "18:26",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:35",
+       "hora": "18:32",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:47",
+       "hora": "18:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:54",
+       "hora": "18:53",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:03",
+       "hora": "19:05",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:19",
+       "hora": "19:25",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:20",
+       "hora": "19:28",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:36",
+       "hora": "19:50",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:05",
+       "hora": "20:16",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:32",
+       "hora": "20:39",
        "acessivel": true,
        "previsto": false
       },
@@ -15057,17 +14922,17 @@
        "previsto": false
       },
       {
-       "hora": "21:03",
+       "hora": "21:02",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:18",
+       "hora": "21:17",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:34",
+       "hora": "21:33",
        "acessivel": true,
        "previsto": false
       },
@@ -15087,27 +14952,27 @@
        "previsto": false
       },
       {
-       "hora": "22:12",
+       "hora": "22:18",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:23",
+       "hora": "22:28",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:43",
+       "hora": "22:48",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "23:13",
+       "hora": "23:18",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "23:37",
+       "hora": "23:39",
        "acessivel": true,
        "previsto": false
       }
@@ -15322,11 +15187,6 @@
        "hora": "22:39",
        "acessivel": true,
        "previsto": false
-      },
-      {
-       "hora": "23:30",
-       "acessivel": true,
-       "previsto": true
       }
      ]
     },
@@ -15499,6 +15359,11 @@
        "hora": "22:29",
        "acessivel": true,
        "previsto": false
+      },
+      {
+       "hora": "23:30",
+       "acessivel": true,
+       "previsto": true
       }
      ]
     }
@@ -15961,1188 +15826,8 @@
      ]
     }
    ],
-   "hash": "89a6f3ef05a66f8d",
-   "alteradaEm": "2026-12-20T15:17:26.133Z"
-  },
-  {
-   "codigo": "235",
-   "nome": "TICAN - UFSC via Beira Mar",
-   "url": "https://www.consorciofenix.com.br/horarios/tican-ufsc-via-beira-mar,235",
-   "caracteristica": "[*] Previsão no TITRI",
-   "quadros": [
-    {
-     "tipoDia": "util",
-     "origem": "TICAN - Box 6",
-     "terminal": "TICAN",
-     "saidas": [
-      {
-       "hora": "06:00",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:15",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:25",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:35",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:45",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:55",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:05",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:15",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:25",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:35",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "14:57",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:10",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:26",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:42",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:57",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:18",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:25",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:35",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:42",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:51",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:58",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:06",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:15",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:23",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:44",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:54",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:20",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:48",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:15",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:45",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "22:00",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "22:25",
-       "acessivel": true,
-       "previsto": false
-      }
-     ]
-    },
-    {
-     "tipoDia": "util",
-     "origem": "UFSC",
-     "terminal": null,
-     "saidas": [
-      {
-       "hora": "06:39",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "06:58",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:21",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:34",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:44",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "07:57",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "08:08",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "08:17",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "08:28",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:37",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "15:51",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:09",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:25",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "16:40",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:01",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:10",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:24",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:36",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:47",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "17:54",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:02",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:11",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:19",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:42",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "18:52",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:07",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:13",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:35",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "19:58",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "20:24",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "22:37",
-       "acessivel": true,
-       "previsto": false
-      },
-      {
-       "hora": "23:02",
-       "acessivel": true,
-       "previsto": false
-      }
-     ]
-    }
-   ],
-   "itinerario": [
-    "TICAN",
-    "Rua Francisco Fausto Martins",
-    "Travessa Olindina Vieira dos Santos",
-    "Rodovia Armando Calil Bulos",
-    "Rodovia José Carlos Daux -SC 401",
-    "Rodovia José Carlos Daux",
-    "Rodovia José Carlos Daux -SC 401",
-    "SC-401",
-    "Rodovia José Carlos Daux -SC 401",
-    "TISAN",
-    "Rodovia José Carlos Daux -SC 401",
-    "Rodovia José Carlos Daux -SC",
-    "Rodovia José Carlos Daux -SC 401",
-    "Rodovia José Carlos Daux -SC 402",
-    "Rodovia José Carlos Daux -SC",
-    "Rodovia José Carlos Daux -SC 401",
-    "Rodovia Jose Carlos Daux/Sc401",
-    "Rodovia José Carlos Daux",
-    "Rodovia José Carlos Daux -SC 401",
-    "TITRI",
-    "Avenida Professor Henrique da Silva Fontes / Beira-Mar Norte",
-    "Rua Delfino Conti"
-   ],
-   "trajetos": [
-    {
-     "nome": "UFSC via Beira Mar",
-     "origens": [
-      "TICAN - Box 6"
-     ],
-     "terminal": "TICAN",
-     "comprimentoM": 23327,
-     "coordenadas": [
-      [
-       -48.45605,
-       -27.45208
-      ],
-      [
-       -48.45591,
-       -27.45148
-      ],
-      [
-       -48.45207,
-       -27.45117
-      ],
-      [
-       -48.45177,
-       -27.45253
-      ],
-      [
-       -48.45757,
-       -27.45303
-      ],
-      [
-       -48.4581,
-       -27.45319
-      ],
-      [
-       -48.45812,
-       -27.45355
-      ],
-      [
-       -48.45749,
-       -27.45409
-      ],
-      [
-       -48.45727,
-       -27.45456
-      ],
-      [
-       -48.4572,
-       -27.45576
-      ],
-      [
-       -48.45732,
-       -27.45725
-      ],
-      [
-       -48.45779,
-       -27.45947
-      ],
-      [
-       -48.4583,
-       -27.46043
-      ],
-      [
-       -48.46259,
-       -27.46526
-      ],
-      [
-       -48.46527,
-       -27.46669
-      ],
-      [
-       -48.46641,
-       -27.46746
-      ],
-      [
-       -48.46889,
-       -27.46948
-      ],
-      [
-       -48.47203,
-       -27.47235
-      ],
-      [
-       -48.47872,
-       -27.47625
-      ],
-      [
-       -48.49494,
-       -27.48274
-      ],
-      [
-       -48.49622,
-       -27.48342
-      ],
-      [
-       -48.49731,
-       -27.48429
-      ],
-      [
-       -48.49817,
-       -27.48516
-      ],
-      [
-       -48.50196,
-       -27.48926
-      ],
-      [
-       -48.50581,
-       -27.49467
-      ],
-      [
-       -48.50966,
-       -27.49762
-      ],
-      [
-       -48.51241,
-       -27.49995
-      ],
-      [
-       -48.5134,
-       -27.50026
-      ],
-      [
-       -48.51459,
-       -27.50186
-      ],
-      [
-       -48.51572,
-       -27.50122
-      ],
-      [
-       -48.51554,
-       -27.50119
-      ],
-      [
-       -48.51448,
-       -27.50171
-      ],
-      [
-       -48.51521,
-       -27.5024
-      ],
-      [
-       -48.51447,
-       -27.50294
-      ],
-      [
-       -48.51316,
-       -27.50981
-      ],
-      [
-       -48.51337,
-       -27.51509
-      ],
-      [
-       -48.51475,
-       -27.5218
-      ],
-      [
-       -48.5145,
-       -27.52342
-      ],
-      [
-       -48.51368,
-       -27.52543
-      ],
-      [
-       -48.51354,
-       -27.52605
-      ],
-      [
-       -48.51379,
-       -27.52882
-      ],
-      [
-       -48.51328,
-       -27.53144
-      ],
-      [
-       -48.51277,
-       -27.53242
-      ],
-      [
-       -48.51181,
-       -27.53372
-      ],
-      [
-       -48.5107,
-       -27.53488
-      ],
-      [
-       -48.50258,
-       -27.54443
-      ],
-      [
-       -48.49929,
-       -27.54847
-      ],
-      [
-       -48.49885,
-       -27.54936
-      ],
-      [
-       -48.49873,
-       -27.55008
-      ],
-      [
-       -48.49898,
-       -27.55121
-      ],
-      [
-       -48.50133,
-       -27.55514
-      ],
-      [
-       -48.50256,
-       -27.55762
-      ],
-      [
-       -48.50504,
-       -27.56466
-      ],
-      [
-       -48.50536,
-       -27.56633
-      ],
-      [
-       -48.50554,
-       -27.56672
-      ],
-      [
-       -48.50623,
-       -27.56718
-      ],
-      [
-       -48.51009,
-       -27.56781
-      ],
-      [
-       -48.5119,
-       -27.56887
-      ],
-      [
-       -48.51233,
-       -27.56954
-      ],
-      [
-       -48.51297,
-       -27.57234
-      ],
-      [
-       -48.51405,
-       -27.57421
-      ],
-      [
-       -48.51457,
-       -27.57574
-      ],
-      [
-       -48.51495,
-       -27.57616
-      ],
-      [
-       -48.52145,
-       -27.57817
-      ],
-      [
-       -48.52397,
-       -27.57926
-      ],
-      [
-       -48.52459,
-       -27.57913
-      ],
-      [
-       -48.52477,
-       -27.57868
-      ],
-      [
-       -48.52462,
-       -27.5785
-      ],
-      [
-       -48.52439,
-       -27.57852
-      ],
-      [
-       -48.52402,
-       -27.57927
-      ],
-      [
-       -48.52347,
-       -27.58106
-      ],
-      [
-       -48.52304,
-       -27.58203
-      ],
-      [
-       -48.52292,
-       -27.58293
-      ],
-      [
-       -48.523,
-       -27.58333
-      ],
-      [
-       -48.52247,
-       -27.58458
-      ],
-      [
-       -48.52231,
-       -27.58468
-      ],
-      [
-       -48.52241,
-       -27.5851
-      ],
-      [
-       -48.5223,
-       -27.5853
-      ],
-      [
-       -48.52179,
-       -27.58536
-      ],
-      [
-       -48.52128,
-       -27.586
-      ],
-      [
-       -48.52092,
-       -27.58615
-      ],
-      [
-       -48.5177,
-       -27.58878
-      ],
-      [
-       -48.5161,
-       -27.59024
-      ],
-      [
-       -48.51544,
-       -27.59141
-      ],
-      [
-       -48.51515,
-       -27.59288
-      ],
-      [
-       -48.51529,
-       -27.5946
-      ],
-      [
-       -48.51676,
-       -27.60004
-      ],
-      [
-       -48.51876,
-       -27.59938
-      ],
-      [
-       -48.51909,
-       -27.599
-      ]
-     ],
-     "pontos": [
-      {
-       "pontoId": "s2q6",
-       "distanciaM": 23324,
-       "segundos": 3668
-      }
-     ]
-    },
-    {
-     "nome": "TICAN",
-     "origens": [
-      "UFSC"
-     ],
-     "terminal": null,
-     "comprimentoM": 23245,
-     "coordenadas": [
-      [
-       -48.51906,
-       -27.59894
-      ],
-      [
-       -48.52011,
-       -27.59807
-      ],
-      [
-       -48.52012,
-       -27.5979
-      ],
-      [
-       -48.5161,
-       -27.59412
-      ],
-      [
-       -48.51531,
-       -27.594
-      ],
-      [
-       -48.51498,
-       -27.59383
-      ],
-      [
-       -48.51503,
-       -27.59221
-      ],
-      [
-       -48.51539,
-       -27.59109
-      ],
-      [
-       -48.51598,
-       -27.59015
-      ],
-      [
-       -48.51694,
-       -27.58914
-      ],
-      [
-       -48.52057,
-       -27.58627
-      ],
-      [
-       -48.52122,
-       -27.58555
-      ],
-      [
-       -48.52247,
-       -27.58541
-      ],
-      [
-       -48.52271,
-       -27.58524
-      ],
-      [
-       -48.52283,
-       -27.58489
-      ],
-      [
-       -48.52275,
-       -27.58447
-      ],
-      [
-       -48.52319,
-       -27.58344
-      ],
-      [
-       -48.52341,
-       -27.58325
-      ],
-      [
-       -48.52342,
-       -27.58309
-      ],
-      [
-       -48.52319,
-       -27.58298
-      ],
-      [
-       -48.52302,
-       -27.58298
-      ],
-      [
-       -48.5226,
-       -27.58439
-      ],
-      [
-       -48.52231,
-       -27.58473
-      ],
-      [
-       -48.52236,
-       -27.58528
-      ],
-      [
-       -48.52226,
-       -27.58534
-      ],
-      [
-       -48.52192,
-       -27.58517
-      ],
-      [
-       -48.52162,
-       -27.58483
-      ],
-      [
-       -48.52242,
-       -27.58301
-      ],
-      [
-       -48.52355,
-       -27.57975
-      ],
-      [
-       -48.52286,
-       -27.57909
-      ],
-      [
-       -48.52086,
-       -27.57832
-      ],
-      [
-       -48.51514,
-       -27.57646
-      ],
-      [
-       -48.51447,
-       -27.57584
-      ],
-      [
-       -48.51391,
-       -27.57421
-      ],
-      [
-       -48.51291,
-       -27.57247
-      ],
-      [
-       -48.51207,
-       -27.56914
-      ],
-      [
-       -48.51189,
-       -27.56895
-      ],
-      [
-       -48.51008,
-       -27.56788
-      ],
-      [
-       -48.50652,
-       -27.56735
-      ],
-      [
-       -48.50574,
-       -27.56705
-      ],
-      [
-       -48.50534,
-       -27.56649
-      ],
-      [
-       -48.50498,
-       -27.56479
-      ],
-      [
-       -48.50358,
-       -27.56067
-      ],
-      [
-       -48.5009,
-       -27.55488
-      ],
-      [
-       -48.49923,
-       -27.5521
-      ],
-      [
-       -48.49854,
-       -27.55052
-      ],
-      [
-       -48.49846,
-       -27.54955
-      ],
-      [
-       -48.49867,
-       -27.54895
-      ],
-      [
-       -48.50143,
-       -27.54545
-      ],
-      [
-       -48.50196,
-       -27.54481
-      ],
-      [
-       -48.5022,
-       -27.54474
-      ],
-      [
-       -48.50401,
-       -27.54249
-      ],
-      [
-       -48.50556,
-       -27.54083
-      ],
-      [
-       -48.51188,
-       -27.5334
-      ],
-      [
-       -48.51315,
-       -27.53154
-      ],
-      [
-       -48.51369,
-       -27.52897
-      ],
-      [
-       -48.51343,
-       -27.52594
-      ],
-      [
-       -48.5143,
-       -27.52361
-      ],
-      [
-       -48.51461,
-       -27.52257
-      ],
-      [
-       -48.51467,
-       -27.52179
-      ],
-      [
-       -48.51345,
-       -27.51609
-      ],
-      [
-       -48.51317,
-       -27.51344
-      ],
-      [
-       -48.51306,
-       -27.51125
-      ],
-      [
-       -48.5132,
-       -27.50885
-      ],
-      [
-       -48.51436,
-       -27.50304
-      ],
-      [
-       -48.51406,
-       -27.50289
-      ],
-      [
-       -48.51362,
-       -27.50152
-      ],
-      [
-       -48.51419,
-       -27.50124
-      ],
-      [
-       -48.51458,
-       -27.50187
-      ],
-      [
-       -48.51565,
-       -27.50133
-      ],
-      [
-       -48.51567,
-       -27.50114
-      ],
-      [
-       -48.51439,
-       -27.50177
-      ],
-      [
-       -48.51411,
-       -27.50138
-      ],
-      [
-       -48.5138,
-       -27.50166
-      ],
-      [
-       -48.51098,
-       -27.49913
-      ],
-      [
-       -48.51096,
-       -27.49888
-      ],
-      [
-       -48.50827,
-       -27.49701
-      ],
-      [
-       -48.50601,
-       -27.49513
-      ],
-      [
-       -48.50526,
-       -27.4943
-      ],
-      [
-       -48.50206,
-       -27.48958
-      ],
-      [
-       -48.49686,
-       -27.48397
-      ],
-      [
-       -48.4946,
-       -27.48268
-      ],
-      [
-       -48.48669,
-       -27.4795
-      ],
-      [
-       -48.48006,
-       -27.477
-      ],
-      [
-       -48.47243,
-       -27.47278
-      ],
-      [
-       -48.46562,
-       -27.46712
-      ],
-      [
-       -48.46398,
-       -27.46644
-      ],
-      [
-       -48.46292,
-       -27.46575
-      ],
-      [
-       -48.45816,
-       -27.46046
-      ],
-      [
-       -48.45772,
-       -27.45972
-      ],
-      [
-       -48.45712,
-       -27.45713
-      ],
-      [
-       -48.45704,
-       -27.45488
-      ],
-      [
-       -48.45728,
-       -27.45028
-      ],
-      [
-       -48.45699,
-       -27.45041
-      ],
-      [
-       -48.45704,
-       -27.45098
-      ],
-      [
-       -48.45687,
-       -27.45117
-      ],
-      [
-       -48.45572,
-       -27.45152
-      ],
-      [
-       -48.45603,
-       -27.45265
-      ],
-      [
-       -48.45618,
-       -27.45263
-      ],
-      [
-       -48.45608,
-       -27.45227
-      ]
-     ],
-     "pontos": [
-      {
-       "pontoId": "s2q6",
-       "distanciaM": 0,
-       "segundos": 0
-      },
-      {
-       "pontoId": "s2qa",
-       "distanciaM": 332,
-       "segundos": 51
-      },
-      {
-       "pontoId": "s2qc",
-       "distanciaM": 510,
-       "segundos": 78
-      }
-     ]
-    }
-   ],
-   "hash": "2a528aef4dae8f8d",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "dbfd8c89d8708652",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "470",
@@ -17210,32 +15895,32 @@
      "terminal": "TITRI",
      "saidas": [
       {
-       "hora": "07:29",
+       "hora": "07:28",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:16",
+       "hora": "12:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:02",
+       "hora": "12:59",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:18",
+       "hora": "16:19",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:58",
+       "hora": "18:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:25",
+       "hora": "18:29",
        "acessivel": true,
        "previsto": false
       }
@@ -18944,8 +17629,8 @@
      ]
     }
    ],
-   "hash": "7de3510f635fefd2",
-   "alteradaEm": "2026-11-24T03:22:13.251Z"
+   "hash": "bac6595e97437065",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "720",
@@ -19400,7 +18085,7 @@
      "terminal": null,
      "saidas": [
       {
-       "hora": "05:56",
+       "hora": "05:55",
        "acessivel": true,
        "previsto": false
       },
@@ -19415,12 +18100,12 @@
        "previsto": false
       },
       {
-       "hora": "07:02",
+       "hora": "07:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:20",
+       "hora": "07:23",
        "acessivel": true,
        "previsto": false
       },
@@ -19430,7 +18115,7 @@
        "previsto": false
       },
       {
-       "hora": "08:02",
+       "hora": "08:01",
        "acessivel": true,
        "previsto": false
       },
@@ -19440,27 +18125,27 @@
        "previsto": false
       },
       {
-       "hora": "08:38",
+       "hora": "08:40",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:12",
+       "hora": "09:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:49",
+       "hora": "09:51",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:27",
+       "hora": "10:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:47",
+       "hora": "10:48",
        "acessivel": true,
        "previsto": false
       },
@@ -19470,7 +18155,7 @@
        "previsto": false
       },
       {
-       "hora": "11:21",
+       "hora": "11:22",
        "acessivel": true,
        "previsto": false
       },
@@ -19480,12 +18165,12 @@
        "previsto": false
       },
       {
-       "hora": "12:06",
+       "hora": "12:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:31",
+       "hora": "12:34",
        "acessivel": true,
        "previsto": false
       },
@@ -19495,47 +18180,47 @@
        "previsto": false
       },
       {
-       "hora": "13:10",
+       "hora": "13:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:25",
+       "hora": "13:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:50",
+       "hora": "13:49",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:07",
+       "hora": "14:09",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:45",
+       "hora": "14:47",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:22",
+       "hora": "15:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:50",
+       "hora": "15:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:28",
+       "hora": "16:31",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:57",
+       "hora": "16:58",
        "acessivel": true,
        "previsto": false
       },
@@ -19545,7 +18230,7 @@
        "previsto": false
       },
       {
-       "hora": "17:44",
+       "hora": "17:49",
        "acessivel": true,
        "previsto": false
       },
@@ -19555,12 +18240,12 @@
        "previsto": false
       },
       {
-       "hora": "18:30",
+       "hora": "18:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:49",
+       "hora": "18:48",
        "acessivel": true,
        "previsto": false
       },
@@ -19570,27 +18255,27 @@
        "previsto": false
       },
       {
-       "hora": "19:34",
+       "hora": "19:36",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:54",
+       "hora": "19:57",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:14",
+       "hora": "20:16",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:48",
+       "hora": "20:51",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:43",
+       "hora": "21:44",
        "acessivel": true,
        "previsto": false
       },
@@ -20124,8 +18809,8 @@
      ]
     }
    ],
-   "hash": "e925bcf532acd9ba",
-   "alteradaEm": "2026-12-20T15:17:26.133Z"
+   "hash": "3339a5b7c236468b",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   },
   {
    "codigo": "845",
@@ -21279,142 +19964,142 @@
      "terminal": "TITRI",
      "saidas": [
       {
-       "hora": "07:11",
+       "hora": "07:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "07:42",
+       "hora": "07:39",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:02",
+       "hora": "07:59",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:11",
+       "hora": "08:10",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:34",
+       "hora": "08:29",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "08:51",
+       "hora": "08:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:14",
+       "hora": "09:11",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "09:34",
+       "hora": "09:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "10:26",
+       "hora": "10:24",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "11:15",
+       "hora": "11:13",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:01",
+       "hora": "12:05",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "12:38",
+       "hora": "12:46",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:19",
+       "hora": "13:18",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "13:54",
+       "hora": "13:53",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "14:36",
+       "hora": "14:34",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "15:22",
+       "hora": "15:34",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:06",
+       "hora": "16:15",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:26",
+       "hora": "16:25",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "16:54",
+       "hora": "16:51",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:14",
+       "hora": "17:11",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "17:46",
+       "hora": "17:43",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:01",
+       "hora": "18:00",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:27",
+       "hora": "18:19",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "18:54",
+       "hora": "18:50",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "19:49",
+       "hora": "19:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "20:44",
+       "hora": "20:52",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "21:47",
+       "hora": "21:45",
        "acessivel": true,
        "previsto": false
       },
       {
-       "hora": "22:10",
+       "hora": "22:19",
        "acessivel": true,
        "previsto": false
       }
@@ -22889,8 +21574,8 @@
      ]
     }
    ],
-   "hash": "b2a1b4a067048047",
-   "alteradaEm": "2026-12-20T15:17:26.133Z"
+   "hash": "cda3b5407b741e1b",
+   "alteradaEm": "2026-12-21T19:09:15.606Z"
   }
  ]
 }
