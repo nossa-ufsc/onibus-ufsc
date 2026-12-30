@@ -2,7 +2,7 @@
  "versao": 1,
  "campus": "florianopolis",
  "fonte": "https://www.consorciofenix.com.br/horarios",
- "coletadoEm": "2026-12-29T17:29:18.884Z",
+ "coletadoEm": "2026-12-30T20:35:23.572Z",
  "diasEspeciais": {
   "2026-01-01": "domingo",
   "2026-02-16": "sabado",
@@ -19756,7 +19756,7 @@
        "previsto": false
       },
       {
-       "hora": "17:03",
+       "hora": "17:01",
        "acessivel": true,
        "previsto": false
       },
@@ -20059,7 +20059,7 @@
        "previsto": false
       },
       {
-       "hora": "17:43",
+       "hora": "17:41",
        "acessivel": true,
        "previsto": false
       },
@@ -21569,8 +21569,8 @@
      ]
     }
    ],
-   "hash": "cda3b5407b741e1b",
-   "alteradaEm": "2026-12-21T19:09:15.606Z"
+   "hash": "c35c0b3570c702c6",
+   "alteradaEm": "2026-12-30T20:35:23.572Z"
   }
  ]
 }
